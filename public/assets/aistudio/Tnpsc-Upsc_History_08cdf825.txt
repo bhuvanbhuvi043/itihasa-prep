@@ -1,0 +1,1038 @@
+										
+x	Names that appeared in exam questions									
+	Past question names									
+										
+	Direct and Answer rows are your first revision pass. Options and false statements are labelled.									
+										
+	Name	Topic	Exam and paper	Year	Exam date	Question	Role in the question	What to study	Paper or official archive	Reading copy
+	A. H. Longhurst	Modern India	UPSC CSE Prelims GS I	2023		Q81	Direct	Common field of work of five researchers	Official source	Open source
+	A. K. Fazlul Huq	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q53	Distractor	Muslim League at its founding.	Official source	
+	A. P. J. Abdul Kalam	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	A. P. J. Abdul Kalam	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q125	Answer	Identify Wings of Fire autobiographer from choices	Official source	Open source
+	A. Subbarayalu Reddiar	Tamil Nadu political history	TNPSC Group IV GS	2022	2022-07-24	Q101	Direct	Chronology of Madras Presidency chief ministers	Official source	Open source
+	A. V. Alexander	World War II and colonial India	TNPSC Group IV GS	2011	2011-07-30	Q15	Distractor	British Viceroy who declared India at war in 1939	Official source	Open source
+	Abbé Barthélemy Carré	Medieval India	UPSC CSE Prelims GS I	2018		Q73	Option	Traveller who wrote about Indian diamonds	Official source	Open source
+	Abdul Waheed Khan	Arts and culture	TNPSC Group IV GS	2014	2014-12-21	Q142	Correct match	Match practitioners of painting, dance, music, and sculpture	Official source	Open source
+	Abraham Lincoln	World history and WWII-era figure	TNPSC Group IV GS	2024	2024-06-09	Q105	Distractor	I Have a Dream speech, not a WWII topic	Official source	Open source
+	Acharya Narendra Dev	Independent India	UPSC CSE Prelims GS I	2024		Q73	Direct	Parties paired with leaders	Official source	Open source
+	Achutappa Nayak	Medieval Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q173	Answer	Thanjavur Nayak and Battle of Talikota as represented in the paper key	Official source	Open source
+	Aditya Chola I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q178	Distractor	Madurai Kondan title	Official source	Open source
+	Adiyaman	Ancient Tamil Nadu	TNPSC Group IV GS	2024	2024-06-09	Q179	Answer	Satyaputra in Ashoka's inscriptions	Official source	Open source
+	Aga Khan III	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q53	Distractor	Muslim League at its founding.	Official source	
+	Ahmad Shah	Medieval India	UPSC CSE Prelims GS I	2023		Q49	Option	Gujarat ruler who surrendered Diu to Portugal	Official source	Open source
+	Ahmad Shah Durrani	Medieval India	UPSC CSE Prelims GS I	2021		Q48	Named in prompt	Territorial origins of Arcot, Mysore and Rohilkhand	Official source	Open source
+	Ajatashatru	Ancient India	TNPSC Group IV GS	2014	2014-12-21	Q183	Distractor	Last Mauryan ruler	Official source	Open source
+	Akbar	Medieval India	UPSC CSE Mains GS I	2025		Q2	Direct	Main features of Akbar’s religious policy and synthesis.	Official source	
+	Akbar	Medieval India	UPSC CSE Prelims GS I	2022		Q94	Option	Reign in which Yogavasistha was translated into Persian	Official source	Open source
+	Akbar	Medieval India	TNPSC Group IV GS	2019	2019-09-01	Q124	Distractor	Silver rupiya and modern currency	Official source	Open source
+	Akbar	Medieval India	UPSC CSE Prelims GS I	2019		Q13	Direct	Proposed relationships among Indian religious figures and rulers	Official source	Open source
+	Akbar	Medieval India	UPSC CSE Prelims GS I	2019		Q16	Option	Tansen's title and compositions	Official source	Open source
+	Akbar	Medieval India	UPSC CSE Prelims GS I	2019		Q17	Option	Emperor linked to albums and individual portraits	Official source	Open source
+	Akbar	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q125	Distractor	Mughal emperor under whom Sikh Guru Tegh Bahadur was executed	Official source	Open source
+	Akbar	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q185	Distractor	Chain of Justice	Official source	Open source
+	Akbar	Medieval India	TNPSC Group IV GS	2011	2011-07-30	Q5	Named in stem	Guardian of Akbar	Official source	Open source
+	Al-Biruni	Medieval and independent India	UPSC CSE Prelims GS I	2022		Q96	Named in prompt	Accounts and history of Somnath Temple	Official source	Open source
+	Al-Biruni	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q133	Distractor	Poet known as the Parrot of India	Official source	Open source
+	Ala-ud-Din Bahman Shah	Medieval India	TNPSC Group IV GS	2024	2024-06-09	Q160	Answer	Second Alexander title on coins as framed by the exam key	Official source	Open source
+	Ala-ud-din Khalji	Medieval India	UPSC CSE Prelims GS I	2022		Q57	Direct	Mongol conflict during Sultanate reigns	Official source	Open source
+	Alauddin Khalji	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q192	Distractor	Identify the ruler whose original name was Farid	Official source	Open source
+	Alexander Burnes	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q139	Distractor	First surveyor of the Archaeological Survey of India	Official source	Open source
+	Alexander Cunningham	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q139	Answer	First surveyor of the Archaeological Survey of India	Official source	Open source
+	Alexander Heron	Tamil Nadu resistance	TNPSC Group IV GS	2014	2014-12-21	Q138	Distractor	British officer associated with capture of Nerkattumseval in the exam	Official source	Open source
+	Alexander Rea	Modern India	UPSC CSE Prelims GS I	2023		Q81	Direct	Common field of work of five researchers	Official source	Open source
+	Alexander Read	Modern India	UPSC CSE Prelims GS I	2017		Q13	Direct	Introduction of the Ryotwari Settlement	Official source	Open source
+	Alexander the Great	Medieval India	TNPSC Group IV GS	2024	2024-06-09	Q160	Named in stem	Second Alexander title on coins as framed by the exam key	Official source	Open source
+	Alfonso de Albuquerque	Medieval India	UPSC CSE Prelims GS I	2022		Q59	Named in prompt	Early European footholds in India	Official source	Open source
+	Alfred Marshall	World history before WWI	TNPSC Group IV GS	2018	2018-02-11	Q200	Distractor	Founder of scientific socialism	Official source	Open source
+	Amarasimha	Ancient India	TNPSC Group IV GS	2022	2022-07-24	Q188	Correct match	Match astronomer, poet, lexicographer and physician	Official source	Open source
+	Amarasimha	Ancient India	UPSC CSE Prelims GS I	2020		Q36	Direct	Scholars matched with rulers	Official source	Open source
+	Amir Khusrau	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q133	Answer	Poet known as the Parrot of India	Official source	Open source
+	Amoghavarsha	Medieval India	UPSC CSE Prelims GS I	2025		Q16	Option	Indian ruler who campaigned against Srivijaya	Official source	Open source
+	Amoghavarsha I	Ancient and early medieval India	TNPSC Group IV GS	2025	2025-07-12	Q177	Correct match	Match authors to Kavirajamarga, Adipurana, Mahapurana and Kadambari	Official source	Open source
+	Amoghavarsha I	Medieval India	UPSC CSE Prelims GS I	2015		Q47	Option	Founder of a city south of a Krishna tributary	Official source	Open source
+	Andal	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q120	Correct match	Match Tamil religious and literary works to figures	Official source	Open source
+	Angela Merkel	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q192	Answer	2013 award named for Indira Gandhi	Official source	Open source
+	Anna Chandy	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q121	Distractor	First woman Supreme Court judge	Official source	Open source
+	Annamacharya	Indian art and culture	UPSC CSE Prelims GS I	2018		Q44	Direct	Carnatic composers and their works	Official source	Open source
+	Annie Besant	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q34	Named in prompt	Karunagara Menon and Justice newspaper.	Official source	
+	Annie Besant	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q17	False pairing	Party and movement associations.	Official source	
+	Annie Besant	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q115	Matching item	Publications, leaders, and associations.	Official source	
+	Annie Besant	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q173	Named in prompt	Justice Party and Home Rule.	Official source	
+	Annie Besant	Religious and social reform	TNPSC Group IV GS	2025	2025-07-12	Q116	False statement	Founding and location of the Theosophical Society	Official source	Open source
+	Annie Besant	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q171	Distractor	Campaign against the Devadasi system	Official source	Open source
+	Annie Besant	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q187	Answer	Attributed freedom and subjection quotation	Official source	Open source
+	Annie Besant	Social reform	TNPSC Group IIIA GS	2023	2023-01-28	Q112	Answer	Theosophical ideas in New India and Commonweal.	Official source	
+	Annie Besant	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q160	Distractor	Woman penalised for defying the salt laws during Civil Disobedience in Tamil Nadu.	Official source	
+	Annie Besant	Modern India	UPSC CSE Prelims GS I	2021		Q46	Option	Secretary of the Hindu Female School	Official source	Open source
+	Annie Besant	Indian freedom movement	TNPSC Group IV GS	2019	2019-09-01	Q164	Distractor	Home Rule League in Bombay	Official source	Open source
+	Annie Besant	Religious and social reform	TNPSC Group IV GS	2019	2019-09-01	Q165	Correct match	Match honorifics and publications to founders and writers	Official source	Open source
+	Annie Besant	Modern India	UPSC CSE Prelims GS I	2015		Q46	Option	Leader of the salt march on the Tanjore coast	Official source	Open source
+	Annie Besant	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q108	False statement	Find false statements about nationalists and reformers	Official source	Open source
+	Annie Besant	Tamil Nadu social reform	TNPSC Group IV GS	2011	2011-07-30	Q47	Distractor	Tamil Nadu's first woman doctor as framed in the paper	Official source	Open source
+	Annie Besant	Religious and social reform	TNPSC Group IV GS	2011	2011-07-30	Q58	Distractor	Founder of Brahmo Samaj	Official source	Open source
+	Aram Shah	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q195	Distractor	First ruler to start building the Qutb Minar	Official source	Open source
+	Aranganatha Mudaliyar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q120	Correct match	Match Tamil religious and literary works to figures	Official source	Open source
+	Arthur Wellesley (printed name)	Modern India	UPSC CSE Prelims GS I	2018		Q89	Direct	Colonial education institutions and proposed founders	Official source	Open source
+	Arunagirinathar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q69	Distractor	Identify the author of the cited Tamil verse	Official source	Open source
+	Aryadeva	Ancient and medieval India	UPSC CSE Prelims GS I	2022		Q56	Direct	Religious traditions of three historical scholars	Official source	Open source
+	Ashfaqullah Khan	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q122	Direct	Kakori conspiracy case defendants	Official source	Open source
+	Ashok Mehta	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q116	Eponym	Chronology of Panchayati Raj committees; surnames in committee titles	Official source	Open source
+	Ashok Mehta	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	Ashoka	Ancient India	UPSC CSE Mains GS I	2026		Q1	Direct	Ashokan inscriptions as evidence for Mauryan history.	Official source	
+	Ashoka	Ancient India	UPSC CSE Prelims GS I	2025		Q19	Named in prompt	Offices named in Ashokan inscriptions	Official source	Open source
+	Ashoka	Ancient Tamil Nadu	TNPSC Group IV GS	2024	2024-06-09	Q179	Named in stem	Satyaputra in Ashoka's inscriptions	Official source	Open source
+	Ashoka	Ancient India	UPSC CSE Prelims GS I	2022		Q91	Direct	Locations of major rock edicts	Official source	Open source
+	Ashoka	Ancient India	UPSC CSE Prelims GS I	2020		Q30	Option	Ruler whose inscription advised respect for other sects	Official source	Open source
+	Ashoka	Ancient India	UPSC CSE Prelims GS I	2019		Q8	Direct	Location of an inscription and portrait naming Ashoka	Official source	Open source
+	Ashoka	Ancient India	TNPSC Group IV GS	2016	2016-11-06	Q174	Distractor	Allahabad Pillar inscription and Gupta conquests	Official source	Open source
+	Ashoka	Ancient India	UPSC CSE Prelims GS I	2016		Q39	Direct	First decipherment of the Ashokan edicts	Official source	Open source
+	Ashoka	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q185	Distractor	Chain of Justice	Official source	Open source
+	Ashoka	Ancient and medieval India	TNPSC Group IV GS	2013	2013-08-25	Q189	Correct match	Match historical rulers to inscriptions	Official source	Open source
+	Ashwin Fernandes	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q107	Distractor	Identify author of Ambedkar: A Life	Official source	Open source
+	Athiveerarama Pandiyar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q170	Correct match	Match classical moral works to authors	Official source	Open source
+	Auguste Rodin	Arts and culture	TNPSC Group IV GS	2014	2014-12-21	Q142	Correct match	Match practitioners of painting, dance, music, and sculpture	Official source	Open source
+	Aurangzeb	Medieval India	UPSC CSE Prelims GS I	2022		Q94	Option	Reign in which Yogavasistha was translated into Persian	Official source	Open source
+	Aurangzeb	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q125	Answer	Mughal emperor under whom Sikh Guru Tegh Bahadur was executed	Official source	Open source
+	Aurobindo Ghose	Post-independence Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q180	Distractor	Tamil rendering of national motto under Annadurai	Official source	Open source
+	Aurobindo Ghosh	Freedom struggle	TNPSC Group IA Mains GS I	2025	2025-12-08	Q7	Direct	Aurobindo as a revolutionary nationalist.	Official source	
+	Aurobindo Ghosh	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q3	Answer	New Lamps for Old.	Official source	
+	Aurobindo Ghosh	Modern India	UPSC CSE Prelims GS I	2018		Q11	Option	Politician identified from biographies, time in America and Assembly service	Official source	Open source
+	Aurobindo Ghosh	Modern India	UPSC CSE Prelims GS I	2016		Q92	Option	Main cause of the Surat Split	Official source	Open source
+	Avvaiyar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q170	Correct match	Match classical moral works to authors	Official source	Open source
+	Avvaiyar	Tamil literature	TNPSC Group IV GS	2024	2024-06-09	Q129	Distractor	Praise for the Tirukkural	Official source	Open source
+	Avvaiyar	Tamil literature	TNPSC Group IV GS	2013	2013-08-25	Q141	Correct match	Match works to authors	Official source	Open source
+	Ayyankali	Social reform	TNPSC Group IIIA GS	2023	2023-01-28	Q112	Distractor	Theosophical ideas in New India and Commonweal.	Official source	
+	B. K. Acharya	Post-independence India	TNPSC Group IV GS	2019	2019-09-01	Q114	Distractor	First Chief Vigilance Commissioner	Official source	Open source
+	B. Krishna Pillai	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	B. Munuswamy Naidu	Tamil Nadu political history	TNPSC Group IV GS	2022	2022-07-24	Q101	Direct	Chronology of Madras Presidency chief ministers	Official source	Open source
+	B. P. Mandal	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q157	Eponym	Indicators of the Mandal Commission; named in the commission title	Official source	Open source
+	B. P. Wadia	Tamil Nadu labour movement	TNPSC Group IV GS	2025	2025-07-12	Q180	False statement	Madurai Harvey Mill strike and labour figures	Official source	Open source
+	B. P. Wadia	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q187	Distractor	Attributed freedom and subjection quotation	Official source	Open source
+	B. R. Ambedkar	Constitutional history	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q66	Matching item	Political leaders and their visions.	Official source	
+	B. R. Ambedkar	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q30	Matching item	Commemorative days and associated leaders.	Official source	
+	B. R. Ambedkar	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q122	Matching item	Poona Pact.	Official source	
+	B. R. Ambedkar	Modern India	UPSC CSE Prelims GS I	2025		Q78	Option	Founder of the Self-Respect Movement	Official source	Open source
+	B. R. Ambedkar	Constitutional history	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q2	Direct	The Problem of the Rupee.	Official source	
+	B. R. Ambedkar	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q107	Named in title	Identify author of Ambedkar: A Life	Official source	Open source
+	B. R. Ambedkar	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q162	Named in stem	Directive Principles of State Policy as novel features	Official source	Open source
+	B. R. Ambedkar	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q166	Answer	Architect of India's Constitution	Official source	Open source
+	B. R. Ambedkar	Independent India	UPSC CSE Prelims GS I	2024		Q61	Option	Provisional president of the Constituent Assembly	Official source	Open source
+	B. R. Ambedkar	Social reform	TNPSC Group I Mains GS I	2023	2023-08-11	Q1	Direct	Ambedkar as a social and political leader.	Official source	
+	B. R. Ambedkar	Constitutional history	TNPSC Group IIIA GS	2023	2023-01-28	Q183	Distractor	Scholar associated with cooperative federalism in India.	Official source	
+	B. R. Ambedkar	Independent India	UPSC CSE Prelims GS I	2023		Q85	Named in prompt	Constitution Day and Drafting Committee chronology	Official source	Open source
+	B. R. Ambedkar	Indian freedom movement	TNPSC Group IV GS	2022	2022-07-24	Q142	Distractor	Identify the speaker of a quote on faiths and national outlook	Official source	Open source
+	B. R. Ambedkar	Modern India	UPSC CSE Prelims GS I	2020		Q28	Option	Publisher of Vital-Vidhvansak	Official source	Open source
+	B. R. Ambedkar	Post-independence India	TNPSC Group IV GS	2016	2016-11-06	Q118	Answer	Chairman of Constitution Drafting Committee	Official source	Open source
+	B. R. Ambedkar	Modern India	TNPSC Group IV GS	2016	2016-11-06	Q181	Direct	Ambedkar's birthplace at Mhow	Official source	Open source
+	B. R. Ambedkar	Social reform	UPSC CSE Mains GS I	2015		Q4	Direct	Compare Ambedkar and Gandhi on advancing oppressed communities.	Official source	Open source
+	Babur	Medieval India	TNPSC Group IV GS	2019	2019-09-01	Q124	Distractor	Silver rupiya and modern currency	Official source	Open source
+	Babur	Medieval India	UPSC CSE Prelims GS I	2015		Q41	Direct	Consequences of Babur's arrival	Official source	Open source
+	Badruddin Tyabji	Modern India	UPSC CSE Prelims GS I	2015		Q48	Direct	Early Indian National Congress presidents	Official source	Open source
+	Bahadur Shah	Medieval India	UPSC CSE Prelims GS I	2023		Q49	Option	Gujarat ruler who surrendered Diu to Portugal	Official source	Open source
+	Bahadur Shah II	Indian resistance	TNPSC Group IV GS	2019	2019-09-01	Q113	Correct match	Match leaders of the Revolt of 1857 to regions	Official source	Open source
+	Bahadur Shah II	Indian resistance	TNPSC Group IV GS	2011	2011-07-30	Q48	Distractor	Revolt of 1857 figure in western Bihar	Official source	Open source
+	Bahlul Lodi	Colonial India	TNPSC Group IV GS	2018	2018-02-11	Q193	Distractor	Grant of Pondicherry to the French	Official source	Open source
+	Bairam Khan	Medieval India	TNPSC Group IV GS	2011	2011-07-30	Q5	Answer	Guardian of Akbar	Official source	Open source
+	Bal Gangadhar Tilak	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q17	False pairing	Party and movement associations.	Official source	
+	Bal Gangadhar Tilak	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q123	Distractor	Defence lawyer in the Alipore bomb case	Official source	Open source
+	Bal Gangadhar Tilak	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q173	Distractor	Author of Poverty and Un-British Rule in India	Official source	Open source
+	Bal Gangadhar Tilak	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q75	Correct match	Newspapers and associated editors.	Official source	
+	Bal Gangadhar Tilak	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q172	Distractor	Non-Cooperation and the associated leader.	Official source	
+	Bal Gangadhar Tilak	Modern India	UPSC CSE Prelims GS I	2021		Q44	Option	Person associated with Songs from Prison	Official source	Open source
+	Bal Gangadhar Tilak	Indian freedom movement	TNPSC Group IV GS	2019	2019-09-01	Q164	Answer	Home Rule League in Bombay	Official source	Open source
+	Bal Gangadhar Tilak	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q154	False pairing	Jallianwala Bagh enquiry and other proposed links	Official source	Open source
+	Balban	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q133	Distractor	Poet known as the Parrot of India	Official source	Open source
+	Ballala II	Medieval India	UPSC CSE Prelims GS I	2015		Q47	Option	Founder of a city south of a Krishna tributary	Official source	Open source
+	Balwant Rai Mehta	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q116	Eponym	Chronology of Panchayati Raj committees; surnames in committee titles	Official source	Open source
+	Banabhatta	Ancient and early medieval India	TNPSC Group IV GS	2025	2025-07-12	Q177	Correct match	Match authors to Kavirajamarga, Adipurana, Mahapurana and Kadambari	Official source	Open source
+	Banabhatta	Indian literature and intellectual history	TNPSC Group IV GS	2013	2013-08-25	Q143	Correct match	Match Malgudi Days, Harshacharita, Arthashastra and Satyarth Prakash	Official source	Open source
+	Bankim Chandra Chattopadhyay	Modern India	UPSC CSE Prelims GS I	2018		Q80	Option	Chronology of nineteenth-century social and literary developments	Official source	Open source
+	Barack Obama	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	Barindra Kumar Ghosh	Modern India	UPSC CSE Prelims GS I	2022		Q53	Direct	Freedom fighters and Ghadar Party membership	Official source	Open source
+	Batukeshwar Dutt	Freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q14	Matching item	Central Legislative Assembly protest of 1929.	Official source	
+	Batukeshwar Dutt	Indian freedom movement	TNPSC Group IV GS	2022	2022-07-24	Q114	Correct statement	1929 Central Legislative Assembly incident	Official source	Open source
+	Begum Hazrat Mahal	Indian resistance	TNPSC Group IV GS	2019	2019-09-01	Q113	Correct match	Match leaders of the Revolt of 1857 to regions	Official source	Open source
+	Bhagat Singh	Freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q14	Matching item	Central Legislative Assembly protest of 1929.	Official source	
+	Bhagat Singh	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q171	Matching item	Sequence of events involving reform and revolutionary history.	Official source	
+	Bhagat Singh	Indian freedom movement	TNPSC Group IV GS	2025	2025-07-12	Q179	False statement	Terms of the Gandhi–Irwin Pact	Official source	Open source
+	Bhagat Singh	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q172	Answer	Author of Why I Am an Atheist	Official source	Open source
+	Bhagat Singh	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q170	Answer	Founder of the Naujawan Bharat Sabha.	Official source	
+	Bhagat Singh	Indian freedom movement	TNPSC Group IV GS	2022	2022-07-24	Q114	Direct	1929 Central Legislative Assembly incident	Official source	Open source
+	Bharathidasan	Tamil literature	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q160	Matching item	Authors and their works.	Official source	
+	Bhasa	Ancient India	UPSC CSE Prelims GS I	2024		Q63	Direct	Work attributed to playwright Bhasa	Official source	Open source
+	Bhaskarrao Jadhav	Modern India	UPSC CSE Prelims GS I	2025		Q78	Option	Founder of the Self-Respect Movement	Official source	Open source
+	Bhavabhuti	Ancient and medieval India	UPSC CSE Prelims GS I	2021		Q41	Direct	Common profession of three historical figures	Official source	Open source
+	Bhoja	Medieval India	UPSC CSE Prelims GS I	2022		Q92	Direct	Kings matched with their dynasties	Official source	Open source
+	Bhoja	Ancient and medieval India	UPSC CSE Prelims GS I	2020		Q24	Direct	Chronology of dynastic history	Official source	Open source
+	Bilhana	Ancient and medieval India	UPSC CSE Prelims GS I	2023		Q46	Direct	Literary works matched with authors	Official source	Open source
+	Bimbisara	Ancient India	TNPSC Group IV GS	2014	2014-12-21	Q183	Distractor	Last Mauryan ruler	Official source	Open source
+	Bipin Chandra Pal	Modern India	UPSC CSE Prelims GS I	2018		Q11	Option	Politician identified from biographies, time in America and Assembly service	Official source	Open source
+	Birsa Munda	Modern India	UPSC CSE Prelims GS I	2020		Q35	Option	Event called Ulgulan	Official source	Open source
+	Brihadratha Maurya	Ancient India	TNPSC Group IV GS	2014	2014-12-21	Q183	Answer	Last Mauryan ruler	Official source	Open source
+	C. N. Annadurai	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q74	Direct	Statements on Annadurai’s ideas.	Official source	
+	C. N. Annadurai	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q172	Matching item	1948 Erode conference.	Official source	
+	C. N. Annadurai	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q32	Direct	Annadurai and Tamil political history.	Official source	
+	C. N. Annadurai	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q172	Distractor	Author of Why I Am an Atheist	Official source	Open source
+	C. N. Annadurai	Post-independence Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q180	Answer	Tamil rendering of national motto under Annadurai	Official source	Open source
+	C. N. Annadurai	Post-independence Tamil Nadu	TNPSC Group IV GS	2013	2013-08-25	Q139	Named in stem	Madras State renamed Tamil Nadu	Official source	Open source
+	C. Natesa Mudaliar	India and World War I	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q84	Distractor	Medical service aboard SS Madras and the Kaisar-i-Hind Medal.	Official source	
+	C. Natesa Mudaliar	Tamil Nadu social reform	TNPSC Group IV GS	2025	2025-07-12	Q166	Direct	South Indian Celebrities compares Natesa Mudaliar with Gandhi	Official source	Open source
+	C. Natesa Mudaliar	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q124	Distractor	Recipient of Rao Sahib, Rao Bahadur and Diwan Bahadur honors	Official source	Open source
+	C. P. Ramaswamy Iyer	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	C. R. Das	Modern India	UPSC CSE Prelims GS I	2025		Q73	Option	Legal defence following Chauri Chaura	Official source	Open source
+	C. Rajagopalachari	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q177	Matching item	Harijan Sevak Sangh executive committee.	Official source	
+	C. Rajagopalachari	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q178	Matching item	Historical figures and their institutions.	Official source	
+	C. Rajagopalachari	Independent India	UPSC CSE Prelims GS I	2024		Q61	Option	Provisional president of the Constituent Assembly	Official source	Open source
+	C. Rajagopalachari	Independent India	UPSC CSE Prelims GS I	2024		Q73	Direct	Parties paired with leaders	Official source	Open source
+	C. Rajagopalachari	Freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q133	Matching item	Party founders and associations.	Official source	
+	C. Rajagopalachari	Modern India	UPSC CSE Prelims GS I	2015		Q46	Answer	Leader of the salt march on the Tanjore coast	Official source	Open source
+	C. Rajagopalachari (Rajaji)	Indian freedom movement	TNPSC Group IV GS	2025	2025-07-12	Q169	False statement	Claim about Madras boycott and composition of the Simon Commission	Official source	Open source
+	C. Rajagopalachari (Rajaji)	Tamil Nadu political history	TNPSC Group IV GS	2022	2022-07-24	Q101	Direct	Chronology of Madras Presidency chief ministers	Official source	Open source
+	C. Rajagopalachari (Rajaji)	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q139	Answer	First Indian Governor-General of independent India	Official source	Open source
+	C. Rajagopalachari (Rajaji)	Indian freedom movement and WWII era	TNPSC Group IV GS	2013	2013-08-25	Q105	Eponym	Chronology of August Offer, C.R. Formula, Wavell Plan and Interim Government	Official source	Open source
+	C. Rajagopalachari (Rajaji)	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q73	Answer	First Indian Governor-General of independent India	Official source	Open source
+	C. Rangarajan	Colonial institutions	TNPSC Group IIIA GS	2023	2023-01-28	Q180	Distractor	First governor of the Reserve Bank of India.	Official source	
+	C. V. Raman	Indian science and culture	UPSC CSE Prelims GS I	2016		Q99	Option	Mathematician whose life inspired The Man Who Knew Infinity	Official source	Open source
+	C. W. Damodaram Pillai	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q113	Distractor	Author of Manonmaniam.	Official source	
+	Chaitanya Mahaprabhu	Medieval India	UPSC CSE Mains GS I	2018		Q11	Direct	How Chaitanya changed the Bhakti movement.	Official source	Open source
+	Chand Bibi	Medieval India	TNPSC Group IV GS	2011	2011-07-30	Q5	Distractor	Guardian of Akbar	Official source	Open source
+	Chandragupta	Ancient India	TNPSC Group IV GS	2016	2016-11-06	Q176	Distractor	Gupta ruler associated with foundation of Nalanda	Official source	Open source
+	Chandragupta II	Ancient India	UPSC CSE Prelims GS I	2025		Q15	Option	Ruler during Fa-hien's visit to India	Official source	Open source
+	Chandragupta II	Ancient India	UPSC CSE Prelims GS I	2020		Q36	Direct	Scholars matched with rulers	Official source	Open source
+	Chandrashekhar Azad	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q170	Distractor	Founder of the Naujawan Bharat Sabha.	Official source	
+	Charles Masson	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q139	Distractor	First surveyor of the Archaeological Survey of India	Official source	Open source
+	Charles Wood	Modern India	UPSC CSE Prelims GS I	2018		Q19	Named title	Colonial education policy proposals	Official source	Open source
+	Chellamuthu Sethupathi	Tamil Nadu resistance	TNPSC Group IV GS	2025	2025-07-12	Q178	False statement	Sivagangai queen's campaign and allies	Official source	Open source
+	Chengiz Khan (Genghis Khan)	Medieval India	UPSC CSE Prelims GS I	2021		Q38	Direct	Invasions and arrivals matched with reigns	Official source	Open source
+	Cheraman Perumal Nayanar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q120	Correct match	Match Tamil religious and literary works to figures	Official source	Open source
+	Chinna Maruthu	Tamil Nadu resistance	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q181	Matching item	Sivaganga and the South Indian Rebellion of 1801.	Official source	
+	Chinna Maruthu	Tamil Nadu resistance	TNPSC Group IV GS	2011	2011-07-30	Q32	Distractor	Early Tamil resistance to East India Company rule	Official source	Open source
+	Chittaranjan Das	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q123	Answer	Defence lawyer in the Alipore bomb case	Official source	Open source
+	Chittaranjan Das	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q137	Correct match	Founders of Swaraj Party; other pairs as printed	Official source	Open source
+	Chittaranjan Das	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q25	Correct match	Match presidents and political bodies including Forward Bloc	Official source	Open source
+	Clement Attlee	Indian freedom movement and WWII aftermath	TNPSC Group IV GS	2013	2013-08-25	Q106	Named in stem	Chronology of Nehru Report, Round Table Conference, Individual Satyagraha and Attlee announcement as printed	Official source	Open source
+	Collector Jackson	Tamil Nadu resistance	TNPSC Group IV GS	2014	2014-12-21	Q138	Distractor	British officer associated with capture of Nerkattumseval in the exam	Official source	Open source
+	Colonel Campbell	Tamil Nadu resistance	TNPSC Group IV GS	2014	2014-12-21	Q138	Answer	British officer associated with capture of Nerkattumseval in the exam	Official source	Open source
+	Colonel Forbes	Tamil Nadu resistance	TNPSC Group IV GS	2012	2012-07-07	Q27	False pairing	Vellore uprising and officials	Official source	Open source
+	Colonel Heron	Tamil Nadu resistance	TNPSC Group IIIA GS	2023	2023-01-28	Q121	Distractor	The British officer who executed Kattabomman.	Official source	
+	Cornwallis	Modern India	UPSC CSE Prelims GS I	2024		Q57	Direct	Revenue collection rules	Official source	Open source
+	Courtenay Ilbert	Colonial India	TNPSC Group IV GS	2014	2014-12-21	Q188	Eponym	Date of Ilbert Bill; only surname in bill title	Official source	Open source
+	Cyril Ramaphosa	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	Dadabhai Naoroji	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q173	Answer	Author of Poverty and Un-British Rule in India	Official source	Open source
+	Dadabhai Naoroji	Modern India	UPSC CSE Prelims GS I	2015		Q20	Direct	Economic critics of colonial rule	Official source	Open source
+	Dadabhai Naoroji	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q26	False pairing	Founders of Abhinav Bharat Society	Official source	Open source
+	Dadaji Kondadev	Medieval India	TNPSC Group IV GS	2022	2022-07-24	Q164	Correct statement	Mentor, coronation and Surat statements	Official source	Open source
+	Daulat Khan Lodi	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q175	Distractor	Last Delhi Sultan	Official source	Open source
+	David Wilkie	Arts and culture	TNPSC Group IV GS	2014	2014-12-21	Q142	Correct match	Match practitioners of painting, dance, music, and sculpture	Official source	Open source
+	Dayananda Saraswati	Social reform	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q29	Matching item	Reformers and movements matching.	Official source	
+	Dayananda Saraswati	Religious and social reform	TNPSC Group IV GS	2019	2019-09-01	Q165	Correct match	Match honorifics and publications to founders and writers	Official source	Open source
+	Dayananda Saraswati	Indian literature and intellectual history	TNPSC Group IV GS	2013	2013-08-25	Q143	Correct match	Match Malgudi Days, Harshacharita, Arthashastra and Satyarth Prakash	Official source	Open source
+	Dayananda Saraswati	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q190	Correct match	Match reformers to societies	Official source	Open source
+	Dayananda Saraswati	Religious and social reform	TNPSC Group IV GS	2011	2011-07-30	Q58	Distractor	Founder of Brahmo Samaj	Official source	Open source
+	Debendranath Tagore	Modern India	UPSC CSE Prelims GS I	2021		Q46	Option	Secretary of the Hindu Female School	Official source	Open source
+	Debendranath Tagore	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q155	Correct match	Match societies and reform movements with figures	Official source	Open source
+	Deen Dayal Upadhyay	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	Deva Raya II	Medieval India	UPSC CSE Prelims GS I	2021		Q38	Direct	Invasions and arrivals matched with reigns	Official source	Open source
+	Devaraya I	Medieval India	UPSC CSE Prelims GS I	2023		Q48	Option	Vijayanagara ruler associated with a Tungabhadra dam and canal	Official source	Open source
+	Dhanvantari	Ancient India	TNPSC Group IV GS	2022	2022-07-24	Q188	Correct match	Match astronomer, poet, lexicographer and physician	Official source	Open source
+	Dheeran Chinnamalai	Tamil Nadu resistance	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q84	Distractor	Original name of Oomaithurai.	Official source	
+	Dheeran Chinnamalai	Tamil Nadu resistance	TNPSC Group IV GS	2024	2024-06-09	Q174	Direct	Kongu resistance to East India Company	Official source	Open source
+	Dheeran Chinnamalai	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q163	Correct match	Connect resistance figures with forts and places	Official source	Open source
+	Dignaga	Ancient and medieval India	UPSC CSE Prelims GS I	2022		Q56	Direct	Religious traditions of three historical scholars	Official source	Open source
+	Dinabandhu Mitra	Modern India	UPSC CSE Prelims GS I	2018		Q80	Option	Chronology of nineteenth-century social and literary developments	Official source	Open source
+	Dinkarrao Javalkar	Modern India	UPSC CSE Prelims GS I	2025		Q78	Option	Founder of the Self-Respect Movement	Official source	Open source
+	Droupadi Murmu	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	E. M. S. Namboodiripad	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	Edward Clive	Tamil Nadu resistance	TNPSC Group IIIA GS	2023	2023-01-28	Q121	Distractor	The British officer who executed Kattabomman.	Official source	
+	Edward Hilton Young	Modern India	UPSC CSE Prelims GS I	2026		Q2	Named title	Reason for colonial rupee–sterling rate policy	Official source	Open source
+	Edwin Montagu	Modern India	UPSC CSE Prelims GS I	2026		Q18	Named title	Reforms and community-based political alliances	Official source	Open source
+	Edwin Montagu	Modern India	UPSC CSE Prelims GS I	2016		Q64	Named title	Field addressed in the 1918 reform proposals	Official source	Open source
+	Erode Tamilanban	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q74	Answer	Sahitya Akademi award for a Tamil poetry work	Official source	Open source
+	Fa-hien (Faxian)	Ancient India	UPSC CSE Prelims GS I	2025		Q15	Named in prompt	Ruler during Fa-hien's visit to India	Official source	Open source
+	Firoz Shah Tughlaq	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q195	Distractor	First ruler to start building the Qutb Minar	Official source	Open source
+	Francis Whyte Ellis	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q171	Matching item	Ideologies and systems matching.	Official source	
+	Francis Whyte Ellis	Tamil literature and colonial history	TNPSC Group IV GS	2012	2012-07-07	Q78	Answer	Issued a gold coin featuring Thiruvalluvar	Official source	Open source
+	Francis Xavier	Medieval India	UPSC CSE Prelims GS I	2021		Q39	Direct	Francis Xavier's order and Goa connection	Official source	Open source
+	François Bernier	Medieval India	UPSC CSE Prelims GS I	2018		Q73	Option	Traveller who wrote about Indian diamonds	Official source	Open source
+	Frederick Pethick-Lawrence	World War II and colonial India	TNPSC Group IV GS	2011	2011-07-30	Q15	Distractor	British Viceroy who declared India at war in 1939	Official source	Open source
+	G. G. Mehta	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	G. Ramachandran	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q177	Matching item	Harijan Sevak Sangh executive committee.	Official source	
+	G. Ramachandran	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q185	False pairing	Panchayati Raj committees and chairpersons	Official source	Open source
+	G. Subramania Iyer	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q115	Matching item	Publications, leaders, and associations.	Official source	
+	G. Subramania Iyer	Indian press and nationalism	TNPSC Group IV GS	2025	2025-07-12	Q115	Correct match	Match newspaper names to editors or founders	Official source	Open source
+	G. Subramania Iyer	Tamil Nadu freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q32	Matching item	Founders of Madras newspapers.	Official source	
+	G. Subramania Iyer	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q123	Distractor	Defence lawyer in the Alipore bomb case	Official source	Open source
+	G. Subramania Iyer	Indian press and nationalism	TNPSC Group IV GS	2022	2022-07-24	Q165	Direct	Bharati's publications and the founding of The Hindu	Official source	Open source
+	G. Subramania Iyer	Modern India	UPSC CSE Prelims GS I	2015		Q20	Direct	Economic critics of colonial rule	Official source	Open source
+	G. U. Pope	Tamil literature and colonial history	TNPSC Group IV GS	2012	2012-07-07	Q78	Distractor	Issued a gold coin featuring Thiruvalluvar	Official source	Open source
+	G. U. Pope	Tamil literature	TNPSC Group IV GS	2011	2011-07-30	Q55	Answer	Praise for Periya Puranam	Official source	Open source
+	G. V. K. Rao	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q116	Eponym	Chronology of Panchayati Raj committees; surnames in committee titles	Official source	Open source
+	Ganesh Damodar Savarkar	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q26	Correct match	Founders of Abhinav Bharat Society	Official source	Open source
+	Gautama Buddha	Ancient India	UPSC CSE Prelims GS I	2026		Q6	Option	Subject of the Hallisalasya painting in Bagh Caves	Official source	Open source
+	Gautama Buddha	Ancient India	UPSC CSE Prelims GS I	2026		Q12	Option	Meaning of the empty seat in Buddhist art	Official source	Open source
+	Gautama Buddha	Ancient India	UPSC CSE Prelims GS I	2024		Q54	Direct	Epithets of Gautama Buddha	Official source	Open source
+	Gautama Buddha	Ancient India	UPSC CSE Prelims GS I	2015		Q39	Direct	Kingdoms associated with the Buddha's life	Official source	Open source
+	Gazulu Lakshminarasu Chetty	Tamil Nadu freedom struggle	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q33	Direct	Gazulu Lakshminarasu Chetty and early political associations.	Official source	
+	Gazulu Lakshminarasu Chetty	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q76	Answer	Madras Native Association.	Official source	
+	Gazulu Lakshminarasu Chetty	Modern India	UPSC CSE Prelims GS I	2017		Q37	Direct	Political organisations and their founders/leaders	Official source	Open source
+	Georg Bühler	Ancient India	UPSC CSE Prelims GS I	2016		Q39	Option	First decipherment of the Ashokan edicts	Official source	Open source
+	George Joseph	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q177	Matching item	Evaluate statements about Vaikom.	Official source	
+	George S. Arundale	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q187	Distractor	Attributed freedom and subjection quotation	Official source	Open source
+	Giuseppe Garibaldi	Modern India	UPSC CSE Prelims GS I	2018		Q11	Named in prompt	Politician identified from biographies, time in America and Assembly service	Official source	Open source
+	Giuseppe Mazzini	Modern India	UPSC CSE Prelims GS I	2018		Q11	Named in prompt	Politician identified from biographies, time in America and Assembly service	Official source	Open source
+	Gopal Baba Walangkar	Modern India	UPSC CSE Prelims GS I	2020		Q28	Option	Publisher of Vital-Vidhvansak	Official source	Open source
+	Gopal Hari Deshmukh	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q75	False pairing	Newspapers and associated editors.	Official source	
+	Gopal Krishna Gokhale	Freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q73	Option	Founder of the Servants of the People Society.	Official source	
+	Gopal Krishna Gokhale	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q173	Distractor	Author of Poverty and Un-British Rule in India	Official source	Open source
+	Gopal Krishna Gokhale	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q178	False statement	Identify statements about the lawyer and Swadeshi leader	Official source	Open source
+	Gopala	Ancient and medieval India	UPSC CSE Prelims GS I	2020		Q24	Direct	Chronology of dynastic history	Official source	Open source
+	Gopala Nayak	Tamil Nadu resistance	TNPSC Group IV GS	2025	2025-07-12	Q178	Correct statement	Sivagangai queen's campaign and allies	Official source	Open source
+	Gopala Nayak	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q150	Correct match	Match resistance figures to allies or events	Official source	Open source
+	Granville Austin	Constitutional history	TNPSC Group IIIA GS	2023	2023-01-28	Q183	Answer	Scholar associated with cooperative federalism in India.	Official source	
+	Gunabhadra	Ancient and early medieval India	TNPSC Group IV GS	2025	2025-07-12	Q177	Correct match	Match authors to Kavirajamarga, Adipurana, Mahapurana and Kadambari	Official source	Open source
+	Gurbaksh Singh Dhillon	India and World War II	UPSC CSE Prelims GS I	2021		Q47	Direct	Role of three Indian National Army officers	Official source	Open source
+	Guru Gobind Singh	Indian resistance	TNPSC Group IV GS	2011	2011-07-30	Q48	Distractor	Revolt of 1857 figure in western Bihar	Official source	Open source
+	Guru Tegh Bahadur	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q125	Named in stem	Mughal emperor under whom Sikh Guru Tegh Bahadur was executed	Official source	Open source
+	H. C. Mookherjee	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q166	Distractor	Architect of India's Constitution	Official source	Open source
+	H. S. Olcott	Modern India	UPSC CSE Prelims GS I	2021		Q36	Option	Historical association of Madanapalle	Official source	Open source
+	Harbilas Sarda	Post-independence India	TNPSC Group IV GS	2018	2018-02-11	Q144	Eponym	Twenty Point Programme and other policy milestones	Official source	Open source
+	Harcourt Butler	Modern India	UPSC CSE Prelims GS I	2017		Q26	Named title	Purpose of the 1927 Butler Committee	Official source	Open source
+	Harihara I	Medieval India	UPSC CSE Prelims GS I	2015		Q47	Option	Founder of a city south of a Krishna tributary	Official source	Open source
+	Harsha (period marker)	Ancient India	UPSC CSE Prelims GS I	2020		Q25	Named in prompt	Meaning of hundi in sources after Harsha	Official source	Open source
+	Harshavardhana	Ancient India	UPSC CSE Prelims GS I	2020		Q30	Option	Ruler whose inscription advised respect for other sects	Official source	Open source
+	Harshavardhana	Ancient India	UPSC CSE Prelims GS I	2020		Q36	Direct	Scholars matched with rulers	Official source	Open source
+	Harshavardhana (period marker)	Ancient India	UPSC CSE Prelims GS I	2021		Q34	Named in prompt	Northern kingdoms before Harshavardhana's rise	Official source	Open source
+	Hastimalla	Ancient and medieval India	UPSC CSE Prelims GS I	2021		Q41	Direct	Common profession of three historical figures	Official source	Open source
+	Helena Blavatsky	Religious and social reform	TNPSC Group IV GS	2025	2025-07-12	Q116	Correct statement	Founding and location of the Theosophical Society	Official source	Open source
+	Helena Blavatsky	Modern India	UPSC CSE Prelims GS I	2021		Q36	Option	Historical association of Madanapalle	Official source	Open source
+	Helena Blavatsky	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q190	Correct match	Match reformers to societies	Official source	Open source
+	Henry Louis Vivian Derozio	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q155	Correct match	Match societies and reform movements with figures	Official source	Open source
+	Henry Steel Olcott	Religious and social reform	TNPSC Group IV GS	2025	2025-07-12	Q116	Correct statement	Founding and location of the Theosophical Society	Official source	Open source
+	Hugh Rose	Revolt of 1857	TNPSC Group I Prelims	2024	2024-07-13	Q198	Named in prompt	Hugh Rose’s remark about Rani Lakshmibai.	Official source	
+	Humayun	Medieval India	UPSC CSE Prelims GS I	2022		Q94	Option	Reign in which Yogavasistha was translated into Persian	Official source	Open source
+	Humayun	Medieval India	UPSC CSE Prelims GS I	2019		Q17	Option	Emperor linked to albums and individual portraits	Official source	Open source
+	Humayun	Indian archaeology	TNPSC Group IV GS	2018	2018-02-11	Q191	Distractor	Bhopal rulers who helped preserve Sanchi; tomb owners were distractors	Official source	Open source
+	Hyder Ali	Tamil Nadu resistance	TNPSC Group IV GS	2025	2025-07-12	Q178	Correct statement	Sivagangai queen's campaign and allies	Official source	Open source
+	I. K. Gujral	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q109	Answer	Prime minister during hung Parliament period as framed	Official source	Open source
+	Ibrahim Ali	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q175	Distractor	Last Delhi Sultan	Official source	Open source
+	Ibrahim Lodi	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q192	Distractor	Identify the ruler whose original name was Farid	Official source	Open source
+	Ibrahim Lodi	Colonial India	TNPSC Group IV GS	2018	2018-02-11	Q193	Distractor	Grant of Pondicherry to the French	Official source	Open source
+	Ibrahim Lodi	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q175	Answer	Last Delhi Sultan	Official source	Open source
+	Ilamcetcenni	Ancient Tamil Nadu	TNPSC Group IV GS	2022	2022-07-24	Q108	Distractor	Identify the Chera among Chola rulers	Official source	Open source
+	Iltutmish	Medieval India	TNPSC Group I/IA Prelims	2025	2025-06-15	Q117	Direct	Conquests of Iltutmish.	Official source	
+	Iltutmish	Medieval India	UPSC CSE Prelims GS I	2021		Q38	Direct	Invasions and arrivals matched with reigns	Official source	Open source
+	Iltutmish	Colonial India	TNPSC Group IV GS	2018	2018-02-11	Q193	Distractor	Grant of Pondicherry to the French	Official source	Open source
+	Iltutmish	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q195	Distractor	First ruler to start building the Qutb Minar	Official source	Open source
+	Indira Gandhi	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q127	Answer	Prime minister during the 42nd Amendment	Official source	Open source
+	Indira Gandhi	Independent India	UPSC CSE Prelims GS I	2019		Q47	Option	Prime minister when the Ninth Schedule was added	Official source	Open source
+	Indira Gandhi	Independent India	UPSC CSE Prelims GS I	2019		Q48	Named in prompt	Coal nationalisation and later coal policy	Official source	Open source
+	Indira Gandhi	Post-independence India	TNPSC Group IV GS	2018	2018-02-11	Q144	Correct match	Twenty Point Programme and other policy milestones	Official source	Open source
+	Indira Gandhi	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q109	Distractor	Prime minister during hung Parliament period as framed	Official source	Open source
+	Indira Gandhi	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q113	Distractor	Author of Glimpses of World History	Official source	Open source
+	Indira Gandhi	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q161	Direct	Chronology of four prime ministers	Official source	Open source
+	Indira Gandhi	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q192	Eponym	2013 award named for Indira Gandhi	Official source	Open source
+	Indira Gandhi	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q121	Distractor	First woman Supreme Court judge	Official source	Open source
+	Indira Gandhi	Postwar world history	TNPSC Group IV GS	2013	2013-08-25	Q161	Distractor	Father of the consumer movement as framed by paper	Official source	Open source
+	Indira Gandhi	Post-independence India	TNPSC Group IV GS	2012	2012-07-07	Q66	Correct match	First woman prime minister	Official source	Open source
+	Indira Parthasarathy	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q74	Distractor	Sahitya Akademi award for a Tamil poetry work	Official source	Open source
+	Ishwar Chandra Vidyasagar	Modern India	UPSC CSE Prelims GS I	2021		Q46	Option	Secretary of the Hindu Female School	Official source	Open source
+	Iyothee Thass	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q171	Matching item	Ideologies and systems matching.	Official source	
+	Iyothee Thass	Religious and social reform	TNPSC Group IV GS	2025	2025-07-12	Q165	Correct match	Match authors and reformers to their works	Official source	Open source
+	Iyothee Thass	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q128	Direct	First Dravida Mahajana Sabha conference	Official source	Open source
+	J. H. A. Tremenheere	Colonial India	TNPSC Group IV GS	2025	2025-07-12	Q104	Named in stem	Panchami land and the 1892 report	Official source	Open source
+	Jagjivan Ram	Independent India	UPSC CSE Prelims GS I	2024		Q73	Direct	Parties paired with leaders	Official source	Open source
+	Jahangir	Medieval India	UPSC CSE Prelims GS I	2019		Q17	Option	Emperor linked to albums and individual portraits	Official source	Open source
+	Jahangir	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q125	Distractor	Mughal emperor under whom Sikh Guru Tegh Bahadur was executed	Official source	Open source
+	Jahangir	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q185	Answer	Chain of Justice	Official source	Open source
+	Jairam Ramesh	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q96	Distractor	Finance minister in 2010	Official source	Open source
+	Jalal-ud-din Khalji	Medieval India	UPSC CSE Prelims GS I	2022		Q57	Direct	Mongol conflict during Sultanate reigns	Official source	Open source
+	James Burgess	Modern India	UPSC CSE Prelims GS I	2023		Q81	Direct	Common field of work of five researchers	Official source	Open source
+	James Prinsep	Ancient India	UPSC CSE Prelims GS I	2016		Q39	Answer	First decipherment of the Ashokan edicts	Official source	Open source
+	Jawaharlal Nehru	Constitutional history	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q66	Matching item	Political leaders and their visions.	Official source	
+	Jawaharlal Nehru	Freedom struggle	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q80	False pairing	Authors and their books.	Official source	
+	Jawaharlal Nehru	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q127	Distractor	Prime minister during the 42nd Amendment	Official source	Open source
+	Jawaharlal Nehru	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q51	Direct	Books written by Nehru.	Official source	
+	Jawaharlal Nehru	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q159	Distractor	Raksha Bandhan protest during the Bengal partition	Official source	Open source
+	Jawaharlal Nehru	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q120	Distractor	Presiding over the 1931 Karachi session of the Congress.	Official source	
+	Jawaharlal Nehru	Constitutional history	TNPSC Group IIIA GS	2023	2023-01-28	Q183	Distractor	Scholar associated with cooperative federalism in India.	Official source	
+	Jawaharlal Nehru	Indian economic history	TNPSC Group IV GS	2022	2022-07-24	Q118	Eponym	Chronology of national economic plans; some surnames only in plan titles	Official source	Open source
+	Jawaharlal Nehru	Indian freedom movement	TNPSC Group IV GS	2022	2022-07-24	Q142	Answer	Identify the speaker of a quote on faiths and national outlook	Official source	Open source
+	Jawaharlal Nehru	Modern India	UPSC CSE Prelims GS I	2021		Q44	Option	Person associated with Songs from Prison	Official source	Open source
+	Jawaharlal Nehru	Indian freedom movement	TNPSC Group IV GS	2019	2019-09-01	Q164	Distractor	Home Rule League in Bombay	Official source	Open source
+	Jawaharlal Nehru	Independent India	UPSC CSE Prelims GS I	2019		Q47	Option	Prime minister when the Ninth Schedule was added	Official source	Open source
+	Jawaharlal Nehru	Post-independence India	TNPSC Group IV GS	2016	2016-11-06	Q118	Distractor	Chairman of Constitution Drafting Committee	Official source	Open source
+	Jawaharlal Nehru	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q183	Answer	Speaker who reacted to Gandhi's death with the light-has-gone-out remark	Official source	Open source
+	Jawaharlal Nehru	Independent India	UPSC CSE Prelims GS I	2016		Q42	Named in prompt	India–Africa summit chronology	Official source	Open source
+	Jawaharlal Nehru	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q109	Distractor	Prime minister during hung Parliament period as framed	Official source	Open source
+	Jawaharlal Nehru	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q113	Answer	Author of Glimpses of World History	Official source	Open source
+	Jawaharlal Nehru	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q161	Direct	Chronology of four prime ministers	Official source	Open source
+	Jawaharlal Nehru	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q125	Distractor	Identify Wings of Fire autobiographer from choices	Official source	Open source
+	Jawaharlal Nehru	Post-independence India	TNPSC Group IV GS	2012	2012-07-07	Q66	False pairing	First woman prime minister	Official source	Open source
+	Jawaharlal Nehru	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q73	Distractor	First Indian Governor-General of independent India	Official source	Open source
+	Jayakanthan	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q80	Direct	Identify a work by Jayakanthan	Official source	Open source
+	Jayamkondar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q162	Distractor	Tamil poet associated with Odisha in the question.	Official source	
+	Jayaprakash Narayan	Modern India	UPSC CSE Prelims GS I	2026		Q16	Named in prompt	Causes of the formation of the Forward Bloc	Official source	Open source
+	Jayaprakash Narayan	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	Jayashakti	Medieval India	UPSC CSE Prelims GS I	2022		Q92	Direct	Kings matched with their dynasties	Official source	Open source
+	Jean de Thévenot	Medieval India	UPSC CSE Prelims GS I	2018		Q73	Option	Traveller who wrote about Indian diamonds	Official source	Open source
+	Jean-Baptiste Tavernier	Medieval India	UPSC CSE Prelims GS I	2018		Q73	Option	Traveller who wrote about Indian diamonds	Official source	Open source
+	Jesus Christ	Ancient India's religious history	TNPSC Group IV GS	2022	2022-07-24	Q189	Named in stem	Apostle associated in the exam with introduction of Christianity to India	Official source	Open source
+	Jinasena	Ancient and early medieval India	TNPSC Group IV GS	2025	2025-07-12	Q177	Correct match	Match authors to Kavirajamarga, Adipurana, Mahapurana and Kadambari	Official source	Open source
+	Jogesh Chandra Chatterjee	Modern India	UPSC CSE Prelims GS I	2022		Q53	Direct	Freedom fighters and Ghadar Party membership	Official source	Open source
+	John Bannerman	Tamil Nadu resistance	TNPSC Group IV GS	2025	2025-07-12	Q118	False statement	Statements about Kattabomman's conflict with the British	Official source	Open source
+	John Cradock	Tamil Nadu resistance	TNPSC Group IIIA GS	2023	2023-01-28	Q121	Distractor	The British officer who executed Kattabomman.	Official source	
+	John Cradock	Tamil Nadu resistance	TNPSC Group IV GS	2012	2012-07-07	Q27	Correct match	Vellore uprising and officials	Official source	Open source
+	John F. Kennedy	Postwar world history	TNPSC Group IV GS	2013	2013-08-25	Q161	Distractor	Father of the consumer movement as framed by paper	Official source	Open source
+	John Marshall	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q139	Distractor	First surveyor of the Archaeological Survey of India	Official source	Open source
+	John Maynard Keynes	World history before WWI	TNPSC Group IV GS	2018	2018-02-11	Q200	Distractor	Founder of scientific socialism	Official source	Open source
+	John Simon	Indian freedom movement	TNPSC Group IV GS	2025	2025-07-12	Q169	Eponym	Claim about Madras boycott and composition of the Simon Commission	Official source	Open source
+	John Simon	Modern India	UPSC CSE Prelims GS I	2016		Q49	Option title	First use of Swadeshi and Boycott	Official source	Open source
+	John Simon	Modern India	UPSC CSE Prelims GS I	2015		Q16	Named title	Rowlatt Satyagraha and Home Rule League	Official source	Open source
+	Joseph Schumpeter	World history before WWI	TNPSC Group IV GS	2018	2018-02-11	Q200	Distractor	Founder of scientific socialism	Official source	Open source
+	Jyotirao Phule	Religious and social reform	TNPSC Group IV GS	2025	2025-07-12	Q165	Correct match	Match authors and reformers to their works	Official source	Open source
+	Jyotirao Phule	Social reform	UPSC CSE Mains GS I	2025		Q11	Direct	Phule’s work and writings on marginalised groups.	Official source	
+	Jyotirao Phule	Social reform	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q29	Matching item	Reformers and movements matching.	Official source	
+	Jyotirao Phule	Modern India	UPSC CSE Prelims GS I	2020		Q28	Option	Publisher of Vital-Vidhvansak	Official source	Open source
+	Jyotirao Phule	Religious and social reform	TNPSC Group IV GS	2016	2016-11-06	Q131	Correct match	Societies and religious teachings	Official source	Open source
+	K. Bhashyam (Arya)	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q111	Answer	Hoisting the national flag at Fort St. George in 1932.	Official source	
+	K. C. George	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	K. C. Neogy	Modern India	UPSC CSE Prelims GS I	2019		Q15	Direct	National movement figures matched with their positions	Official source	Open source
+	K. C. Wheare	Constitutional history	TNPSC Group IIIA GS	2023	2023-01-28	Q183	Distractor	Scholar associated with cooperative federalism in India.	Official source	
+	K. Kamaraj	Tamil Nadu nationalism	TNPSC Group IV GS	2025	2025-07-12	Q119	False statement	Madras politics in the 1920s and Non-Cooperation	Official source	Open source
+	K. Kamaraj	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q175	Direct	Arrest in the Srivilliputhur case.	Official source	
+	K. Kamaraj	Post-independence Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q152	Direct	Length of service as chief minister	Official source	Open source
+	K. Kamaraj	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	K. Kamaraj	Post-independence Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q180	Distractor	Tamil rendering of national motto under Annadurai	Official source	Open source
+	K. Kamaraj	Modern India	UPSC CSE Prelims GS I	2015		Q46	Option	Leader of the salt march on the Tanjore coast	Official source	Open source
+	K. Kamaraj	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q125	Distractor	Identify Wings of Fire autobiographer from choices	Official source	Open source
+	K. M. Balasubramaniam	Tamil Nadu social reform	TNPSC Group IV GS	2025	2025-07-12	Q166	Named in stem	South Indian Celebrities compares Natesa Mudaliar with Gandhi	Official source	Open source
+	K. Nageswara Rao	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q111	Distractor	Hoisting the national flag at Fort St. George in 1932.	Official source	
+	K. R. Venugopala Sharma	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q114	Answer	Thiruvalluvar portrait attribution as framed in the exam	Official source	Open source
+	K. Santhanam	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q185	Correct match	Panchayati Raj committees and chairpersons	Official source	Open source
+	K. Santhanam	Post-independence India	TNPSC Group IV GS	2019	2019-09-01	Q166	Eponym	Central Vigilance Commission's origins; surname in committee title	Official source	Open source
+	K. T. Shah	Constitutional history	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q66	Matching item	Political leaders and their visions.	Official source	
+	Kabir	Medieval India	UPSC CSE Prelims GS I	2019		Q13	Direct	Proposed relationships among Indian religious figures and rulers	Official source	Open source
+	Kalidasa	Ancient India	TNPSC Group IV GS	2022	2022-07-24	Q188	Correct match	Match astronomer, poet, lexicographer and physician	Official source	Open source
+	Kalidasa	Ancient India	UPSC CSE Prelims GS I	2020		Q36	Direct	Scholars matched with rulers	Official source	Open source
+	Kamban	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q162	Distractor	Tamil poet associated with Odisha in the question.	Official source	
+	Kandukuri Veeresalingam	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q155	Correct match	Match societies and reform movements with figures	Official source	Open source
+	Kapil Sibal	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q96	Distractor	Finance minister in 2010	Official source	Open source
+	Kapilar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q73	Distractor	Author of Iniyavai Narpathu	Official source	Open source
+	Karaikkal Ammaiyar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q120	Correct match	Match Tamil religious and literary works to figures	Official source	Open source
+	Karikala Chola	Ancient Tamil Nadu	TNPSC Group IV GS	2024	2024-06-09	Q179	Distractor	Satyaputra in Ashoka's inscriptions	Official source	Open source
+	Karl Marx	World history before WWI	TNPSC Group IV GS	2018	2018-02-11	Q200	Answer	Founder of scientific socialism	Official source	Open source
+	Karunagara Menon	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q34	Direct	Karunagara Menon and Justice newspaper.	Official source	
+	Karur Neelakandan	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q177	Matching item	Evaluate statements about Vaikom.	Official source	
+	Karuvur Devar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q71	Distractor	Compiler of the Tirumurai	Official source	Open source
+	Kautilya	Ancient India	UPSC CSE Prelims GS I	2022		Q60	Direct	Slavery provisions in the Arthashastra	Official source	Open source
+	Kautilya	Indian literature and intellectual history	TNPSC Group IV GS	2013	2013-08-25	Q143	Correct match	Match Malgudi Days, Harshacharita, Arthashastra and Satyarth Prakash	Official source	Open source
+	Kavimani Desigavinayagam Pillai	Tamil literature	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q160	Matching item	Authors and their works.	Official source	
+	Keshab Chandra Sen	Modern India	UPSC CSE Prelims GS I	2016		Q69	Direct	Organisations associated with a reformer	Official source	Open source
+	Kharavela	Ancient and medieval India	TNPSC Group IV GS	2013	2013-08-25	Q189	Correct match	Match historical rulers to inscriptions	Official source	Open source
+	Khwaja Hasan Nizami	Modern India	UPSC CSE Prelims GS I	2025		Q73	Option	Legal defence following Chauri Chaura	Official source	Open source
+	Khwaja Salimullah	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q53	Answer	Muslim League at its founding.	Official source	
+	Ki. Aa. Pe. Viswanatham	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q113	Answer	Author of Valluvarum Kuralum	Official source	Open source
+	Kochchenganan	Ancient Tamil Nadu	TNPSC Group IV GS	2022	2022-07-24	Q108	Distractor	Identify the Chera among Chola rulers	Official source	Open source
+	Krishna Kant	Modern India	UPSC CSE Prelims GS I	2025		Q73	Option	Legal defence following Chauri Chaura	Official source	Open source
+	Krishnadevaraya	Medieval India	TNPSC Group IV GS	2024	2024-06-09	Q160	Distractor	Second Alexander title on coins as framed by the exam key	Official source	Open source
+	Krishnadevaraya	Medieval India	UPSC CSE Prelims GS I	2024		Q56	Option	Ruler who let the Portuguese fortify Bhatkal	Official source	Open source
+	Krishnadevaraya	Ancient India	UPSC CSE Prelims GS I	2020		Q30	Option	Ruler whose inscription advised respect for other sects	Official source	Open source
+	Krishnadevaraya	Medieval India	UPSC CSE Mains GS I	2016		Q2	Direct	His scholarship and patronage of learning in Vijayanagara.	Official source	Open source
+	Krishnadevaraya	Medieval India	UPSC CSE Prelims GS I	2016		Q9	Direct	Taxation in Vijayanagara under Krishna Deva	Official source	Open source
+	Krishnadevaraya	Medieval India	TNPSC Group IV GS	2011	2011-07-30	Q38	Direct	Ruler's authorship of Amuktamalyada	Official source	Open source
+	Kshemeshvara	Ancient and medieval India	UPSC CSE Prelims GS I	2021		Q41	Direct	Common profession of three historical figures	Official source	Open source
+	Kulothunga Chola III	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q71	Distractor	Compiler of the Tirumurai	Official source	Open source
+	Kumaragupta I	Ancient India	UPSC CSE Prelims GS I	2025		Q15	Option	Ruler during Fa-hien's visit to India	Official source	Open source
+	Kumaragupta I	Ancient India	TNPSC Group IV GS	2016	2016-11-06	Q176	Answer	Gupta ruler associated with foundation of Nalanda	Official source	Open source
+	Kumaraguruparar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q170	Correct match	Match classical moral works to authors	Official source	Open source
+	Kumaraguruparar	Tamil literature	TNPSC Group IV GS	2013	2013-08-25	Q141	Correct match	Match works to authors	Official source	Open source
+	Kumaraguruparar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q69	Distractor	Identify the author of the cited Tamil verse	Official source	Open source
+	Kunwar Singh	Indian resistance	TNPSC Group IV GS	2011	2011-07-30	Q48	Answer	Revolt of 1857 figure in western Bihar	Official source	Open source
+	Kuyili	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q110	Direct	Chronology of deaths of resistance figures	Official source	Open source
+	Kuyili	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q150	False pairing	Match resistance figures to allies or events	Official source	Open source
+	L. M. Singhvi	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q116	Eponym	Chronology of Panchayati Raj committees; surnames in committee titles	Official source	Open source
+	Lal Bahadur Shastri	Independent India	UPSC CSE Prelims GS I	2019		Q47	Option	Prime minister when the Ninth Schedule was added	Official source	Open source
+	Lal Bahadur Shastri	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q161	Direct	Chronology of four prime ministers	Official source	Open source
+	Lal Bahadur Shastri	Independent India	UPSC CSE Mains GS I	2013		Q7	Related study name	The prompt gives the slogan Jai Jawan Jai Kisan. Shastri is the associated study name.	Official source	Open source
+	Lala Hardayal	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q17	Correct match	Party and movement associations.	Official source	
+	Lala Hardayal	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q52	Distractor	Mitra Mela association.	Official source	
+	Lala Lajpat Rai	Freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q73	Answer	Founder of the Servants of the People Society.	Official source	
+	Lala Lajpat Rai	Modern India	UPSC CSE Prelims GS I	2018		Q11	Option	Politician identified from biographies, time in America and Assembly service	Official source	Open source
+	Lord Canning	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q139	Distractor	First Indian Governor-General of independent India	Official source	Open source
+	Lord Canning	Colonial India	TNPSC Group IV GS	2012	2012-07-07	Q15	Distractor	First agricultural research centre in India as framed by the paper	Official source	Open source
+	Lord Chelmsford	Modern India	UPSC CSE Prelims GS I	2026		Q18	Named title	Reforms and community-based political alliances	Official source	Open source
+	Lord Chelmsford	India and World War I	UPSC CSE Prelims GS I	2019		Q14	Named in prompt	Gandhi's role in indenture, the War Conference and Salt Law events	Official source	Open source
+	Lord Chelmsford	Modern India	UPSC CSE Prelims GS I	2016		Q64	Named title	Field addressed in the 1918 reform proposals	Official source	Open source
+	Lord Cornwallis	Colonial India	TNPSC Group I Prelims	2026	2026-09-27	Q15	False pairing	Governor-general or viceroy and policy matches.	Official source	
+	Lord Cornwallis	Colonial India	TNPSC Group IV GS	2025	2025-07-12	Q107	Direct	1793 Permanent Settlement and zamindars	Official source	Open source
+	Lord Cornwallis	Modern India	UPSC CSE Prelims GS I	2017		Q13	Direct	Introduction of the Ryotwari Settlement	Official source	Open source
+	Lord Curzon	Colonial India	TNPSC Group I Prelims	2026	2026-09-27	Q15	Correct match	Governor-general or viceroy and policy matches.	Official source	
+	Lord Curzon	Colonial India	UPSC CSE Mains GS I	2020		Q3	Direct	Curzon’s policies and their effect on the national movement.	Official source	Open source
+	Lord Curzon	Colonial India	TNPSC Group IV GS	2012	2012-07-07	Q15	Answer	First agricultural research centre in India as framed by the paper	Official source	Open source
+	Lord Curzon	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q16	Direct	Curzon and the Bengal partition of 1905	Official source	Open source
+	Lord Dalhousie	Colonial India	TNPSC Group I Prelims	2026	2026-09-27	Q15	False pairing	Governor-general or viceroy and policy matches.	Official source	
+	Lord Dalhousie	Colonial India	UPSC CSE Mains GS I	2013		Q5	Direct	Evaluate Dalhousie’s legacy in the making of modern India.	Official source	Open source
+	Lord Irwin	Freedom struggle	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q60	Named pact	Gandhi–Irwin Pact.	Official source	
+	Lord Irwin	Freedom struggle	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q108	Named pact	Chronology including the Gandhi–Irwin Pact.	Official source	
+	Lord Irwin	Indian freedom movement	TNPSC Group IV GS	2025	2025-07-12	Q179	Named in stem	Terms of the Gandhi–Irwin Pact	Official source	Open source
+	Lord Irwin	Modern India	UPSC CSE Prelims GS I	2025		Q74	Option title	Event after which Gandhi took up the Harijan uplift programme	Official source	Open source
+	Lord Irwin	Modern India	UPSC CSE Prelims GS I	2020		Q27	Dropped question	Terms of the Gandhi–Irwin Pact (question later dropped) Question dropped in the answer key.	Official source	Open source
+	Lord Linlithgow	World War II and colonial India	TNPSC Group IV GS	2011	2011-07-30	Q15	Reported answer	British Viceroy who declared India at war in 1939	Official source	Open source
+	Lord Lytton	Colonial India	TNPSC Group I Prelims	2026	2026-09-27	Q15	False pairing	Governor-general or viceroy and policy matches.	Official source	
+	Lord Lytton	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q189	Correct statement	Delhi Durbar and Vernacular Press Act	Official source	Open source
+	Lord Lytton	Colonial India	TNPSC Group IV GS	2012	2012-07-07	Q15	Distractor	First agricultural research centre in India as framed by the paper	Official source	Open source
+	Lord Minto	Modern India	UPSC CSE Prelims GS I	2016		Q92	Option	Main cause of the Surat Split	Official source	Open source
+	Lord Mountbatten	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q183	Distractor	Speaker who reacted to Gandhi's death with the light-has-gone-out remark	Official source	Open source
+	Lord Mountbatten	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q139	Distractor	First Indian Governor-General of independent India	Official source	Open source
+	Lord Ripon	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q139	Distractor	First Indian Governor-General of independent India	Official source	Open source
+	Lord Ripon	Colonial India	TNPSC Group IV GS	2012	2012-07-07	Q15	Distractor	First agricultural research centre in India as framed by the paper	Official source	Open source
+	Lord Wavell	Indian freedom movement and WWII era	TNPSC Group IV GS	2013	2013-08-25	Q105	Eponym	Chronology of August Offer, C.R. Formula, Wavell Plan and Interim Government	Official source	Open source
+	Lord Wellesley	Modern India	UPSC CSE Prelims GS I	2020		Q34	Direct	Reason for founding Fort William College	Official source	Open source
+	Lord Wellesley	Modern India	UPSC CSE Prelims GS I	2018		Q75	Direct	Purposes of the Subsidiary Alliance	Official source	Open source
+	Lord Willingdon	Freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q180	Matching item	Round Table Conference and related leaders.	Official source	
+	M. A. Jinnah	Modern India	UPSC CSE Prelims GS I	2025		Q73	Option	Legal defence following Chauri Chaura	Official source	Open source
+	M. C. Rajah	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q124	Distractor	Recipient of Rao Sahib, Rao Bahadur and Diwan Bahadur honors	Official source	Open source
+	M. C. Rajah	Tamil Nadu labour movement	TNPSC Group IV GS	2024	2024-06-09	Q175	Distractor	Publisher of the Tamil paper Thozhilalan	Official source	Open source
+	M. Fathima Beevi	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q121	Answer	First woman Supreme Court judge	Official source	Open source
+	M. G. Ranade	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q173	Distractor	Author of Poverty and Un-British Rule in India	Official source	Open source
+	M. M. Punchhi	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q136	Eponym	Chronology of commissions; only surnames in commission titles	Official source	Open source
+	M. N. Roy	Modern India	UPSC CSE Prelims GS I	2026		Q16	Named in prompt	Causes of the formation of the Forward Bloc	Official source	Open source
+	M. N. Roy	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	M. N. Venkatachaliah	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q136	Eponym	Chronology of commissions; only surnames in commission titles	Official source	Open source
+	M. S. Swaminathan	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q88	Answer	Author of Science and Sustainable Food Security	Official source	Open source
+	M. Singaravelar	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q171	Matching item	Ideologies and systems matching.	Official source	
+	M. Singaravelar	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q124	Distractor	Recipient of Rao Sahib, Rao Bahadur and Diwan Bahadur honors	Official source	Open source
+	M. Singaravelar	Tamil Nadu labour movement	TNPSC Group IV GS	2024	2024-06-09	Q175	Answer	Publisher of the Tamil paper Thozhilalan	Official source	Open source
+	M. Veeraraghavachari	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q187	Distractor	Attributed freedom and subjection quotation	Official source	Open source
+	M. Visvesvaraya	Indian economic history	TNPSC Group IV GS	2022	2022-07-24	Q118	Eponym	Chronology of national economic plans; some surnames only in plan titles	Official source	Open source
+	Madan Mohan Malaviya	Modern India	UPSC CSE Prelims GS I	2025		Q73	Option	Legal defence following Chauri Chaura	Official source	Open source
+	Madan Mohan Malaviya	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q184	Distractor	Chair of first Indian National Congress session	Official source	Open source
+	Madurai Kannan Koothanar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q73	Distractor	Author of Iniyavai Narpathu	Official source	Open source
+	Mahakasyapa	Ancient Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q127	Distractor	Jain monk and Dravida Sangha in Madurai	Official source	Open source
+	Maharaja Ranjit Singh	Indian resistance	TNPSC Group IV GS	2011	2011-07-30	Q48	Distractor	Revolt of 1857 figure in western Bihar	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q11	Named in prompt	Bose’s approach and Gandhian nonviolence.	Official source	
+	Mahatma Gandhi	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q30	False statement	Evaluate a statement attributing Vaikom leadership to Gandhi.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q60	Named pact	Gandhi–Irwin Pact.	Official source	
+	Mahatma Gandhi	Constitutional history	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q66	Matching item	Political leaders and their visions.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q80	False pairing	Authors and their books.	Official source	
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2026		Q3	Era or movement cue	Mass participation in the Gandhian movements.	Official source	
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2026		Q16	Named in prompt	Causes of the formation of the Forward Bloc	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q12	Era or movement cue	Order of Gandhian movements.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q17	False pairing	Party and movement associations.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q30	Matching item	Commemorative days and associated leaders.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q122	Matching item	Poona Pact.	Official source	
+	Mahatma Gandhi	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q177	Matching item	Evaluate statements about Vaikom.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q108	Named pact	Chronology including the Gandhi–Irwin Pact.	Official source	
+	Mahatma Gandhi	Tamil Nadu social reform	TNPSC Group IV GS	2025	2025-07-12	Q166	Named in stem	South Indian Celebrities compares Natesa Mudaliar with Gandhi	Official source	Open source
+	Mahatma Gandhi	Indian freedom movement	TNPSC Group IV GS	2025	2025-07-12	Q179	Named in stem	Terms of the Gandhi–Irwin Pact	Official source	Open source
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2025		Q71	Direct	Occasion of Gandhi's statement about sedition	Official source	Open source
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2025		Q74	Direct	Event after which Gandhi took up the Harijan uplift programme	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I Mains GS I	2024	2024-12-11	Q6	Direct	Gandhi’s early career and social impact of his philosophy.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I Prelims	2024	2024-07-13	Q159	Named in prompt	The Romance of Salt and the Dandi March.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I Prelims	2024	2024-07-13	Q196	Direct	Evaluate statements about Gandhi.	Official source	
+	Mahatma Gandhi	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q159	Distractor	Raksha Bandhan protest during the Bengal partition	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2023		Q2	Direct	Compare Gandhi and Tagore on education and nationalism.	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q75	False pairing	Newspapers and associated editors.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q172	Answer	Non-Cooperation and the associated leader.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q177	Direct	Gandhi’s role at the Round Table Conferences.	Official source	
+	Mahatma Gandhi	Freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q180	Matching item	Round Table Conference and related leaders.	Official source	
+	Mahatma Gandhi	Indian economic history	TNPSC Group IV GS	2022	2022-07-24	Q118	Eponym	Chronology of national economic plans; some surnames only in plan titles	Official source	Open source
+	Mahatma Gandhi	Indian freedom movement	TNPSC Group IV GS	2022	2022-07-24	Q142	Distractor	Identify the speaker of a quote on faiths and national outlook	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2021		Q12	Direct	Constructive work during Non-Cooperation and Civil Disobedience.	Official source	Open source
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2021		Q44	Option	Person associated with Songs from Prison	Official source	Open source
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2020		Q27	Dropped question	Terms of the Gandhi–Irwin Pact (question later dropped) Question dropped in the answer key.	Official source	Open source
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2020		Q28	Option	Publisher of Vital-Vidhvansak	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2019		Q11	Era or movement cue	The varied voices of nationalism during the Gandhian phase.	Official source	Open source
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2019		Q6	Direct	Movements and leaders matched	Official source	Open source
+	Mahatma Gandhi	India and World War I	UPSC CSE Prelims GS I	2019		Q14	Direct	Gandhi's role in indenture, the War Conference and Salt Law events	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2018		Q3	Direct	Present-day significance of Gandhi’s ideas.	Official source	Open source
+	Mahatma Gandhi	Post-independence India	TNPSC Group IV GS	2016	2016-11-06	Q118	Distractor	Chairman of Constitution Drafting Committee	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2016		Q4	Era or movement cue	Women’s role in the freedom struggle during the Gandhian phase.	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2016		Q5	Direct	Compare Gandhi’s and Bose’s methods in the freedom struggle.	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2015		Q3	Direct	Evaluate how independence might have unfolded without Gandhi.	Official source	Open source
+	Mahatma Gandhi	Freedom struggle	UPSC CSE Mains GS I	2015		Q4	Direct	Compare Gandhi and Ambedkar on advancing oppressed communities.	Official source	Open source
+	Mahatma Gandhi	Modern India	UPSC CSE Prelims GS I	2015		Q16	Named in prompt	Rowlatt Satyagraha and Home Rule League	Official source	Open source
+	Mahatma Gandhi	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q113	Distractor	Author of Glimpses of World History	Official source	Open source
+	Mahatma Gandhi	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q125	Distractor	Identify Wings of Fire autobiographer from choices	Official source	Open source
+	Mahatma Gandhi	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q156	Direct	Gandhi's leadership after 1920 and the Khilafat distinction	Official source	Open source
+	Mahatma Gandhi	Postwar world history	TNPSC Group IV GS	2013	2013-08-25	Q161	Distractor	Father of the consumer movement as framed by paper	Official source	Open source
+	Mahatma Gandhi	Post-independence India	TNPSC Group IV GS	2012	2012-07-07	Q66	False pairing	First woman prime minister	Official source	Open source
+	Mahatma Gandhi	Indian freedom movement	TNPSC Group IV GS	2011	2011-07-30	Q63	Distractor	Knighthood renunciation over Punjab tragedy; WWI was an event distractor	Official source	Open source
+	Mahatma Gandhi	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q73	Distractor	First Indian Governor-General of independent India	Official source	Open source
+	Mahavira	Ancient Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q127	Distractor	Jain monk and Dravida Sangha in Madurai	Official source	Open source
+	Mahendravarman I	Ancient India	UPSC CSE Prelims GS I	2025		Q14	Option	Pallava ruler associated with three titles	Official source	Open source
+	Mahendravarman I	Ancient and medieval India	UPSC CSE Prelims GS I	2020		Q24	Direct	Chronology of dynastic history	Official source	Open source
+	Mahendravarman I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q179	Answer	Son of Simhavishnu	Official source	Open source
+	Mahendravarman II	Medieval Tamil Nadu	TNPSC Group IV GS	2012	2012-07-07	Q68	Distractor	Builder of the Kanchi Kailasanatha temple	Official source	Open source
+	Mahmud Begarha	Medieval India	UPSC CSE Prelims GS I	2023		Q49	Option	Gujarat ruler who surrendered Diu to Portugal	Official source	Open source
+	Mahmud Gawan	Medieval India	TNPSC Group IV GS	2024	2024-06-09	Q160	Distractor	Second Alexander title on coins as framed by the exam key	Official source	Open source
+	Mahmud of Ghazni	Medieval India	TNPSC Group IV GS	2011	2011-07-30	Q54	Direct	Mahmud's attack on Somnath	Official source	Open source
+	Major Bannerman	Tamil Nadu resistance	TNPSC Group IIIA GS	2023	2023-01-28	Q121	Answer	The British officer who executed Kattabomman.	Official source	
+	Mallikarjun Mansur	Indian art and culture	UPSC CSE Prelims GS I	2026		Q19	Direct	Gharana of the classical singer	Official source	Open source
+	Mallikarjuna	Medieval India	UPSC CSE Prelims GS I	2023		Q48	Option	Vijayanagara ruler associated with a Tungabhadra dam and canal	Official source	Open source
+	Mangal Pandey	Indian resistance	TNPSC Group IV GS	2011	2011-07-30	Q79	Direct	Mangal Pandey at Barrackpore	Official source	Open source
+	Martin Luther	Religious and social reform	TNPSC Group IV GS	2019	2019-09-01	Q165	Named in stem	Match honorifics and publications to founders and writers	Official source	Open source
+	Martin Luther King Jr.	World history and WWII-era figure	TNPSC Group IV GS	2024	2024-06-09	Q105	Answer	I Have a Dream speech, not a WWII topic	Official source	Open source
+	Maruthu Brothers	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q110	Direct	Chronology of deaths of resistance figures	Official source	Open source
+	Maruthu Brothers	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q150	False pairing	Match resistance figures to allies or events	Official source	Open source
+	Maruthu Brothers	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q163	Correct match	Connect resistance figures with forts and places	Official source	Open source
+	Maruthu Pandiyar	Tamil Nadu resistance	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q84	Distractor	Original name of Oomaithurai.	Official source	
+	Maulana Abul Kalam Azad	Freedom struggle	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q80	Correct match	Authors and their books.	Official source	
+	Maulana Abul Kalam Azad	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q120	Distractor	Presiding over the 1931 Karachi session of the Congress.	Official source	
+	Maulana Abul Kalam Azad	Freedom struggle	UPSC CSE Mains GS I	2013		Q8	Direct	Contributions before and after independence.	Official source	Open source
+	Max Müller	Ancient India	UPSC CSE Prelims GS I	2016		Q39	Option	First decipherment of the Ashokan edicts	Official source	Open source
+	Mayuram Vedanayagam Pillai	Tamil literature	TNPSC Group IV GS	2013	2013-08-25	Q141	Correct match	Match works to authors	Official source	Open source
+	Meenakshi Sundaranar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q113	Distractor	Author of Manonmaniam.	Official source	
+	Meghnad Desai	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q107	Distractor	Identify author of Ambedkar: A Life	Official source	Open source
+	Meira Kumar	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q97	Answer	Lok Sabha Speaker in 2010	Official source	Open source
+	Mian Tansen	Medieval India	UPSC CSE Prelims GS I	2019		Q16	Direct	Tansen's title and compositions	Official source	Open source
+	Mir Qasim	Colonial India	TNPSC Group I Mains GS I	2025	2025-12-02	Q1	Direct	Mir Qasim’s conflict with the East India Company.	Official source	
+	Miron Winslow	Tamil literature and colonial history	TNPSC Group IV GS	2012	2012-07-07	Q78	Distractor	Issued a gold coin featuring Thiruvalluvar	Official source	Open source
+	Moovalur Ramamirtham	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q171	Answer	Campaign against the Devadasi system	Official source	Open source
+	Moovalur Ramamirtham	Tamil Nadu labour movement	TNPSC Group IV GS	2024	2024-06-09	Q175	Distractor	Publisher of the Tamil paper Thozhilalan	Official source	Open source
+	Moovalur Ramamirtham	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q160	Distractor	Woman penalised for defying the salt laws during Civil Disobedience in Tamil Nadu.	Official source	
+	Moovalur Ramamirtham	Tamil Nadu reform	TNPSC Group IIIA GS	2023	2023-01-28	Q168	Direct	Birth district of Moovalur Ramamirtham.	Official source	
+	Moovalur Ramamirtham	Tamil Nadu social reform	TNPSC Group IV GS	2022	2022-07-24	Q111	Distractor	Tamil Nadu's first woman doctor as framed by TNPSC	Official source	Open source
+	Morarji Desai	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q127	Distractor	Prime minister during the 42nd Amendment	Official source	Open source
+	Morarji Desai	Independent India	UPSC CSE Prelims GS I	2019		Q47	Option	Prime minister when the Ninth Schedule was added	Official source	Open source
+	Morarji Desai	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q161	Direct	Chronology of four prime ministers	Official source	Open source
+	Mortimer Wheeler	Indian archaeology	TNPSC Group IV GS	2025	2025-07-12	Q132	False statement	Harappan excavations and chronology	Official source	Open source
+	Motilal Nehru	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q172	Distractor	Non-Cooperation and the associated leader.	Official source	
+	Motilal Nehru	Freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q133	Matching item	Party founders and associations.	Official source	
+	Motilal Nehru	Modern India	UPSC CSE Prelims GS I	2018		Q11	Option	Politician identified from biographies, time in America and Assembly service	Official source	Open source
+	Motilal Nehru	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q137	Correct match	Founders of Swaraj Party; other pairs as printed	Official source	Open source
+	Motilal Nehru	Indian freedom movement and WWII aftermath	TNPSC Group IV GS	2013	2013-08-25	Q106	Eponym	Chronology of Nehru Report, Round Table Conference, Individual Satyagraha and Attlee announcement as printed	Official source	Open source
+	Muhammad Ali Jinnah	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q53	Distractor	Muslim League at its founding.	Official source	
+	Muhammad Ali Jinnah	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q73	Distractor	First Indian Governor-General of independent India	Official source	Open source
+	Muhammad bin Tughlaq	Medieval India	UPSC CSE Prelims GS I	2022		Q57	Direct	Mongol conflict during Sultanate reigns	Official source	Open source
+	Muhammad bin Tughluq	Medieval India	UPSC CSE Prelims GS I	2021		Q38	Direct	Invasions and arrivals matched with reigns	Official source	Open source
+	Muhammad Shah	Medieval India	UPSC CSE Prelims GS I	2023		Q49	Option	Gujarat ruler who surrendered Diu to Portugal	Official source	Open source
+	Muhammad Shah III	Medieval India	UPSC CSE Prelims GS I	2024		Q56	Option	Ruler who let the Portuguese fortify Bhatkal	Official source	Open source
+	Muthu Vaduganatha Thevar	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q150	Correct match	Match resistance figures to allies or events	Official source	Open source
+	Muthulakshmi Reddy	Tamil Nadu social reform	TNPSC Group IV GS	2025	2025-07-12	Q168	Direct	Introduced a bill on the dedication of women to temples	Official source	Open source
+	Muthulakshmi Reddy	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q171	Named in stem	Campaign against the Devadasi system	Official source	Open source
+	Muthulakshmi Reddy	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q160	Distractor	Woman penalised for defying the salt laws during Civil Disobedience in Tamil Nadu.	Official source	
+	Muthulakshmi Reddy	Tamil Nadu social reform	TNPSC Group IV GS	2022	2022-07-24	Q111	Answer	Tamil Nadu's first woman doctor as framed by TNPSC	Official source	Open source
+	Muthulakshmi Reddy	Tamil Nadu social reform	TNPSC Group IV GS	2016	2016-11-06	Q123	Correct match	Adyar Cancer Institute association	Official source	Open source
+	Muthulakshmi Reddy	Tamil Nadu social reform	TNPSC Group IV GS	2013	2013-08-25	Q188	Direct	Established Avvai Illam	Official source	Open source
+	Muthulakshmi Reddy	Tamil Nadu social reform	TNPSC Group IV GS	2012	2012-07-07	Q23	Correct match	Justice Party, Devadasi system, Vaikom and Veera Tamilannai	Official source	Open source
+	Muthulakshmi Reddy	Tamil Nadu social reform	TNPSC Group IV GS	2011	2011-07-30	Q47	Answer	Tamil Nadu's first woman doctor as framed in the paper	Official source	Open source
+	N. G. Majumdar	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q113	Correct match	Match Harappan sites with excavators	Official source	Open source
+	N. M. Lokhande	Modern India	UPSC CSE Prelims GS I	2017		Q24	Direct	Factories Act and early labour organising	Official source	Open source
+	N. S. Krishnan	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q172	Named in prompt	1948 Erode conference.	Official source	
+	Nagabhata II	Medieval India	UPSC CSE Prelims GS I	2022		Q92	Direct	Kings matched with their dynasties	Official source	Open source
+	Nagammai	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q171	Distractor	Campaign against the Devadasi system	Official source	Open source
+	Nagarjuna	Ancient and medieval India	UPSC CSE Prelims GS I	2023		Q46	Direct	Literary works matched with authors	Official source	Open source
+	Namakkal Ramalingam Pillai	Tamil literature	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q160	Matching item	Authors and their works.	Official source	
+	Nambiyandar Nambi	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q71	Answer	Compiler of the Tirumurai	Official source	Open source
+	Nandivarman	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q179	Distractor	Son of Simhavishnu	Official source	Open source
+	Nandivarman III	Medieval Tamil Nadu	TNPSC Group IV GS	2012	2012-07-07	Q68	Distractor	Builder of the Kanchi Kailasanatha temple	Official source	Open source
+	Nannuka	Medieval India	UPSC CSE Prelims GS I	2022		Q92	Direct	Kings matched with their dynasties	Official source	Open source
+	Napoleon (adjectival reference)	Modern India	UPSC CSE Prelims GS I	2018		Q75	Option	Purposes of the Subsidiary Alliance	Official source	Open source
+	Narasimha Saluva	Medieval India	UPSC CSE Prelims GS I	2024		Q56	Option	Ruler who let the Portuguese fortify Bhatkal	Official source	Open source
+	Narasimhavarman I	Ancient India	UPSC CSE Prelims GS I	2025		Q14	Option	Pallava ruler associated with three titles	Official source	Open source
+	Narasimhavarman I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q177	Distractor	Gold roof of the Chidambaram Nataraja temple	Official source	Open source
+	Narasimhavarman I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q179	Distractor	Son of Simhavishnu	Official source	Open source
+	Narasimhavarman I	Medieval Tamil Nadu	TNPSC Group IV GS	2012	2012-07-07	Q68	Distractor	Builder of the Kanchi Kailasanatha temple	Official source	Open source
+	Narasimhavarman II (Rajasimha)	Medieval Tamil Nadu	TNPSC Group IV GS	2012	2012-07-07	Q68	Answer	Builder of the Kanchi Kailasanatha temple	Official source	Open source
+	Narayana Guru	Religious and social reform	TNPSC Group IV GS	2016	2016-11-06	Q131	Correct match	Societies and religious teachings	Official source	Open source
+	Nathamuni	Ancient and medieval India	UPSC CSE Prelims GS I	2022		Q56	Direct	Religious traditions of three historical scholars	Official source	Open source
+	Nawab Abdul Latif	Social reform	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q135	Answer	Muhammadan Literary and Scientific Society.	Official source	
+	Nawab Salimullah	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q25	Correct match	Match presidents and political bodies including Forward Bloc	Official source	Open source
+	Nayachandra Suri	Ancient and medieval India	UPSC CSE Prelims GS I	2023		Q46	Direct	Literary works matched with authors	Official source	Open source
+	Neduncheralathan	Ancient Tamil Nadu	TNPSC Group IV GS	2024	2024-06-09	Q179	Distractor	Satyaputra in Ashoka's inscriptions	Official source	Open source
+	Nedunjeliyan	Ancient India	UPSC CSE Prelims GS I	2026		Q15	Direct	Tamilakam kings and dynasties	Official source	Open source
+	Nilakanta Brahmachari	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q178	Matching item	Historical figures and their institutions.	Official source	
+	Nilakanta Brahmachari	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2024	2024-07-13	Q17	Answer	First accused in the Ashe case.	Official source	
+	Nimbarka	Medieval India	UPSC CSE Prelims GS I	2019		Q13	Direct	Proposed relationships among Indian religious figures and rulers	Official source	Open source
+	Nittoor Srinivasa Rau	Post-independence India	TNPSC Group IV GS	2019	2019-09-01	Q114	Answer	First Chief Vigilance Commissioner	Official source	Open source
+	Nizamuddin Panipati	Medieval India	UPSC CSE Prelims GS I	2022		Q94	Named in prompt	Reign in which Yogavasistha was translated into Persian	Official source	Open source
+	Nuniz	Medieval India	UPSC CSE Prelims GS I	2021		Q35	Direct	Skills of Vijayanagara women in Nuniz's account	Official source	Open source
+	O. Panneerselvam	Post-independence Tamil Nadu	TNPSC Group IV GS	2025	2025-07-12	Q109	Direct	Chronology of Tamil Nadu finance ministers	Official source	Open source
+	Ondiveeran	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q150	False pairing	Match resistance figures to allies or events	Official source	Open source
+	Ondiveeran	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q166	False statement	Palayakkarar system and resistance statements	Official source	Open source
+	Oomaithurai	Tamil Nadu resistance	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q181	Matching item	Sivaganga and the South Indian Rebellion of 1801.	Official source	
+	Oomaithurai	Tamil Nadu resistance	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q84	Answer	Original name of Oomaithurai.	Official source	
+	Osborne Smith	Colonial institutions	TNPSC Group IIIA GS	2023	2023-01-28	Q180	Answer	First governor of the Reserve Bank of India.	Official source	
+	Ottakoothar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q162	Answer	Tamil poet associated with Odisha in the question.	Official source	
+	P. Anandacharlu	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q115	Matching item	Publications, leaders, and associations.	Official source	
+	P. C. Alexander	Post-independence India	TNPSC Group IV GS	2012	2012-07-07	Q66	False pairing	First woman prime minister	Official source	Open source
+	P. C. Joshi	Modern India	UPSC CSE Prelims GS I	2019		Q15	Direct	National movement figures matched with their positions	Official source	Open source
+	P. Chidambaram	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q96	Distractor	Finance minister in 2010	Official source	Open source
+	P. S. Kumarasamy Raja	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q178	Matching item	Historical figures and their institutions.	Official source	
+	P. Subbarayan	Tamil Nadu political history	TNPSC Group IV GS	2022	2022-07-24	Q101	Direct	Chronology of Madras Presidency chief ministers	Official source	Open source
+	P. Sundaram Pillai	Tamil literature	TNPSC Group IV GS	2024	2024-06-09	Q129	Answer	Praise for the Tirukkural	Official source	Open source
+	P. Sundaram Pillai	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q113	Answer	Author of Manonmaniam.	Official source	
+	P. T. Rajan	Tamil Nadu political history	TNPSC Group IV GS	2022	2022-07-24	Q101	Direct	Chronology of Madras Presidency chief ministers	Official source	Open source
+	P. Theagaraya Chetty	Tamil Nadu social reform	TNPSC Group IV GS	2012	2012-07-07	Q23	Correct match	Justice Party, Devadasi system, Vaikom and Veera Tamilannai	Official source	Open source
+	P. V. Rajamannar	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q136	Eponym	Chronology of commissions; only surnames in commission titles	Official source	Open source
+	P. V. Rajamannar	Post-independence India	TNPSC Group IV GS	2022	2022-07-24	Q186	Eponym	Match Centre–state bodies and a court judgment; surnames in titles	Official source	Open source
+	P. Varadarajulu Naidu	Tamil Nadu labour movement	TNPSC Group IV GS	2025	2025-07-12	Q180	Correct statement	Madurai Harvey Mill strike and labour figures	Official source	Open source
+	Padma Subrahmanyam	Arts and culture	TNPSC Group IV GS	2014	2014-12-21	Q142	Correct match	Match practitioners of painting, dance, music, and sculpture	Official source	Open source
+	Palanivel Thiaga Rajan	Post-independence Tamil Nadu	TNPSC Group IV GS	2025	2025-07-12	Q109	Direct	Chronology of Tamil Nadu finance ministers	Official source	Open source
+	Pandita Ramabai	Tamil Nadu social reform	TNPSC Group IV GS	2022	2022-07-24	Q111	Distractor	Tamil Nadu's first woman doctor as framed by TNPSC	Official source	Open source
+	Pandita Ramabai	Tamil Nadu social reform	TNPSC Group IV GS	2011	2011-07-30	Q47	Distractor	Tamil Nadu's first woman doctor as framed in the paper	Official source	Open source
+	Panini	Ancient India	UPSC CSE Prelims GS I	2020		Q36	Direct	Scholars matched with rulers	Official source	Open source
+	Paramesvaravarman	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q179	Distractor	Son of Simhavishnu	Official source	Open source
+	Parantaka I	Ancient and medieval India	UPSC CSE Prelims GS I	2020		Q24	Direct	Chronology of dynastic history	Official source	Open source
+	Parantaka I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q177	Answer	Gold roof of the Chidambaram Nataraja temple	Official source	Open source
+	Parantaka I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q178	Answer	Madurai Kondan title	Official source	Open source
+	Parshvanatha	Ancient Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q127	Distractor	Jain monk and Dravida Sangha in Madurai	Official source	Open source
+	Pattabhi Sitaramaiah	Modern India	UPSC CSE Prelims GS I	2021		Q36	Option	Historical association of Madanapalle	Official source	Open source
+	Paul Kennedy	World history and WWII-era figure	TNPSC Group IV GS	2024	2024-06-09	Q105	Distractor	I Have a Dream speech, not a WWII topic	Official source	Open source
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q10	Direct	Dravidar Kazhagam flag.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q67	Matching item	Kudi Arasu and a reform timeline.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q172	Matching item	1948 Erode conference.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group II Mains Paper II	2026	2026-02-22	Q17	Direct	Women’s empowerment.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q82	Direct	Periyar’s exit from Congress and Self-Respect Movement.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q77	Direct	Journals associated with Periyar.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q78	Matching item	Title of Periyar and T. Neelambikai Ammaiyar.	Official source	
+	Periyar E. V. Ramasamy	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q171	Matching item	Sequence of events involving reform and revolutionary history.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q172	Direct	Self-Respect marriages.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q177	Matching item	Evaluate statements about Vaikom.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group IA Mains GS I	2025	2025-12-08	Q1	Direct	Aims and ideology of Self-Respect Movement.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q171	Matching item	Ideologies and systems matching.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu social reform	TNPSC Group IV GS	2025	2025-07-12	Q117	Direct	Periyar began the Self-Respect Movement in 1925	Official source	Open source
+	Periyar E. V. Ramasamy	Modern India	UPSC CSE Prelims GS I	2025		Q78	Answer	Founder of the Self-Respect Movement	Official source	Open source
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I Prelims	2024	2024-07-13	Q135	Direct	Congress, Self-Respect Movement, and Cheranmadevi Gurukulam.	Official source	
+	Periyar E. V. Ramasamy	Social reform	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q29	Matching item	Reformers and movements matching.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q30	Direct	Periyar’s timeline, including Vaikom.	Official source	
+	Periyar E. V. Ramasamy	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q172	Distractor	Author of Why I Am an Atheist	Official source	Open source
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group IIIA GS	2023	2023-01-28	Q169	Direct	Year the women’s conference conferred the title Periyar.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I Prelims	2022	2022-11-19	Q43	Direct	Erode toddy-shop picketing.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu reform	TNPSC Group I Prelims	2022	2022-11-19	Q137	Direct	Sequence of events linked to Periyar.	Official source	
+	Periyar E. V. Ramasamy	Tamil Nadu social reform	TNPSC Group IV GS	2022	2022-07-24	Q115	Direct	Chronology of Periyar's journals and newspapers	Official source	Open source
+	Periyar E. V. Ramasamy	Modern India	UPSC CSE Prelims GS I	2019		Q6	Direct	Movements and leaders matched	Official source	Open source
+	Periyar E. V. Ramasamy	Post-independence Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q180	Distractor	Tamil rendering of national motto under Annadurai	Official source	Open source
+	Periyar E. V. Ramasamy	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q108	Correct statement	Find false statements about nationalists and reformers	Official source	Open source
+	Periyar E. V. Ramasamy	Tamil Nadu social reform	TNPSC Group IV GS	2012	2012-07-07	Q23	Correct match	Justice Party, Devadasi system, Vaikom and Veera Tamilannai	Official source	Open source
+	Periyar E. V. Ramasamy	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q25	False pairing	Match presidents and political bodies including Forward Bloc	Official source	Open source
+	Perum Cheral Irumporai	Ancient Tamil Nadu	TNPSC Group IV GS	2022	2022-07-24	Q108	Answer	Identify the Chera among Chola rulers	Official source	Open source
+	Perunarkilli	Ancient Tamil Nadu	TNPSC Group IV GS	2022	2022-07-24	Q108	Distractor	Identify the Chera among Chola rulers	Official source	Open source
+	Pherozeshah Mehta	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q184	Distractor	Chair of first Indian National Congress session	Official source	Open source
+	Pingali Venkayya	Modern India	UPSC CSE Prelims GS I	2021		Q36	Option	Historical association of Madanapalle	Official source	Open source
+	Pitti Theagaraya Chetty	India and World War I	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q84	Distractor	Medical service aboard SS Madras and the Kaisar-i-Hind Medal.	Official source	
+	Pliny the Elder	Ancient India	TNPSC Group IV GS	2024	2024-06-09	Q127	Named in stem	Roman author's account of the port Musiri	Official source	Open source
+	Poothan Senthanar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q73	Answer	Author of Iniyavai Narpathu	Official source	Open source
+	Prabowo Subianto	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	Pranab Mukherjee	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	Pranab Mukherjee	Post-independence India	TNPSC Group IV GS	2011	2011-07-30	Q96	Answer	Finance minister in 2010	Official source	Open source
+	Prataparudra	Medieval India	UPSC CSE Prelims GS I	2025		Q16	Option	Indian ruler who campaigned against Srivijaya	Official source	Open source
+	Prataparudra II	Medieval India	UPSC CSE Prelims GS I	2015		Q47	Option	Founder of a city south of a Krishna tributary	Official source	Open source
+	Prem Kumar Sehgal	India and World War II	UPSC CSE Prelims GS I	2021		Q47	Direct	Role of three Indian National Army officers	Official source	Open source
+	Puli Thevar	Tamil Nadu resistance	TNPSC Group IIIA GS	2023	2023-01-28	Q161	Direct	The fort outside Puli Thevar’s control.	Official source	
+	Puli Thevar	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q110	Direct	Chronology of deaths of resistance figures	Official source	Open source
+	Puli Thevar	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q150	False pairing	Match resistance figures to allies or events	Official source	Open source
+	Puli Thevar	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q166	Correct statement	Palayakkarar system and resistance statements	Official source	Open source
+	Puli Thevar	Tamil Nadu resistance	TNPSC Group IV GS	2014	2014-12-21	Q138	Distractor	British officer associated with capture of Nerkattumseval in the exam	Official source	Open source
+	Puli Thevar	Tamil Nadu resistance	TNPSC Group IV GS	2011	2011-07-30	Q32	Answer	Early Tamil resistance to East India Company rule	Official source	Open source
+	Pushyamitra Shunga	Ancient India	UPSC CSE Prelims GS I	2020		Q36	Direct	Scholars matched with rulers	Official source	Open source
+	Pushyamitra Shunga	Ancient India	TNPSC Group IV GS	2014	2014-12-21	Q183	Distractor	Last Mauryan ruler	Official source	Open source
+	Qaiqabad	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q133	Distractor	Poet known as the Parrot of India	Official source	Open source
+	Qutb al-Din Aibak	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q195	Answer	First ruler to start building the Qutb Minar	Official source	Open source
+	R. C. Dutt	Modern India	UPSC CSE Prelims GS I	2015		Q20	Direct	Economic critics of colonial rule	Official source	Open source
+	R. D. Banerji	Indian archaeology	TNPSC Group IV GS	2019	2019-09-01	Q123	Named in stem	Mohenjo-daro's discovery in 1922	Official source	Open source
+	R. K. Narayan	Indian literature and intellectual history	TNPSC Group IV GS	2013	2013-08-25	Q143	Correct match	Match Malgudi Days, Harshacharita, Arthashastra and Satyarth Prakash	Official source	Open source
+	R. P. Khanna	Post-independence India	TNPSC Group IV GS	2019	2019-09-01	Q114	Distractor	First Chief Vigilance Commissioner	Official source	Open source
+	R. P. Sethu Pillai	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q113	Distractor	Author of Valluvarum Kuralum	Official source	Open source
+	R. R. Gillespie	Tamil Nadu resistance	TNPSC Group I Prelims	2026	2026-09-27	Q173	Direct	Vellore Mutiny and its suppression.	Official source	
+	R. S. Bisht	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q113	Correct match	Match Harappan sites with excavators	Official source	Open source
+	R. S. Sarkaria	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q136	Eponym	Chronology of commissions; only surnames in commission titles	Official source	Open source
+	R. S. Sarkaria	Post-independence India	TNPSC Group IV GS	2022	2022-07-24	Q186	Eponym	Match Centre–state bodies and a court judgment; surnames in titles	Official source	Open source
+	Rabindranath Tagore	Indian freedom movement	TNPSC Group IV GS	2025	2025-07-12	Q130	Direct	Gave up knighthood after Jallianwala Bagh	Official source	Open source
+	Rabindranath Tagore	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q159	Answer	Raksha Bandhan protest during the Bengal partition	Official source	Open source
+	Rabindranath Tagore	Freedom struggle	UPSC CSE Mains GS I	2023		Q2	Direct	Compare Tagore and Gandhi on education and nationalism.	Official source	Open source
+	Rabindranath Tagore	Modern India	UPSC CSE Prelims GS I	2021		Q36	Option	Historical association of Madanapalle	Official source	Open source
+	Rabindranath Tagore	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q140	Direct	Renunciation of knighthood after Jallianwala Bagh	Official source	Open source
+	Rabindranath Tagore	Indian freedom movement	TNPSC Group IV GS	2011	2011-07-30	Q63	Direct	Knighthood renunciation over Punjab tragedy; WWI was an event distractor	Official source	Open source
+	Radhakanta Deb	Modern India	UPSC CSE Prelims GS I	2017		Q37	Direct	Political organisations and their founders/leaders	Official source	Open source
+	Raghunatha Nayak	Medieval Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q173	Distractor	Thanjavur Nayak and Battle of Talikota as represented in the paper key	Official source	Open source
+	Raja of Panagal	Tamil Nadu political history	TNPSC Group IV GS	2019	2019-09-01	Q121	Named in stem	Staff Selection Board during Panagal ministry	Official source	Open source
+	Raja Ram Mohan Roy	Modern India	UPSC CSE Prelims GS I	2025		Q11	Direct	Views on Eastern philosophy, science and equality	Official source	Open source
+	Raja Ram Mohan Roy	Religious and social reform	TNPSC Group IV GS	2019	2019-09-01	Q165	Correct match	Match honorifics and publications to founders and writers	Official source	Open source
+	Raja Ram Mohan Roy	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q190	Correct match	Match reformers to societies	Official source	Open source
+	Raja Ram Mohan Roy	Religious and social reform	TNPSC Group IV GS	2011	2011-07-30	Q58	Answer	Founder of Brahmo Samaj	Official source	Open source
+	Rajaraja Chola I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q177	Distractor	Gold roof of the Chidambaram Nataraja temple	Official source	Open source
+	Rajaraja Chola I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q178	Distractor	Madurai Kondan title	Official source	Open source
+	Rajaraja Chola I	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q71	Distractor	Compiler of the Tirumurai	Official source	Open source
+	Rajaraja Chola I	Medieval Tamil Nadu	TNPSC Group IV GS	2011	2011-07-30	Q99	Direct	Big Temple of Thanjavur	Official source	Open source
+	Rajaraja Chola II	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q178	Distractor	Madurai Kondan title	Official source	Open source
+	Rajendra Chola I	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q177	Distractor	Gold roof of the Chidambaram Nataraja temple	Official source	Open source
+	Rajendra Chola I	Ancient and medieval India	TNPSC Group IV GS	2013	2013-08-25	Q189	Correct match	Match historical rulers to inscriptions	Official source	Open source
+	Rajendra I	Medieval India	UPSC CSE Prelims GS I	2025		Q16	Option	Indian ruler who campaigned against Srivijaya	Official source	Open source
+	Rajendra Prasad	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q166	Distractor	Architect of India's Constitution	Official source	Open source
+	Rajendra Prasad	Independent India	UPSC CSE Prelims GS I	2024		Q61	Named in prompt	Provisional president of the Constituent Assembly	Official source	Open source
+	Rajendra Prasad	Post-independence India	TNPSC Group IV GS	2016	2016-11-06	Q118	Distractor	Chairman of Constitution Drafting Committee	Official source	Open source
+	Rajendra Prasad	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q183	Distractor	Speaker who reacted to Gandhi's death with the light-has-gone-out remark	Official source	Open source
+	Rajiv Gandhi	Post-independence India	TNPSC Group IV GS	2014	2014-12-21	Q109	Distractor	Prime minister during hung Parliament period as framed	Official source	Open source
+	Rajiv Gandhi	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q113	Distractor	Author of Glimpses of World History	Official source	Open source
+	Rakhmabai	Modern India	UPSC CSE Prelims GS I	2020		Q32	Direct	Legal and social issues in the Rakhmabai case	Official source	Open source
+	Ralph Nader	Postwar world history	TNPSC Group IV GS	2013	2013-08-25	Q161	Answer	Father of the consumer movement as framed by paper	Official source	Open source
+	Ram Nath Kovind	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	Ram Prasad Bismil	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q122	Direct	Kakori conspiracy case defendants	Official source	Open source
+	Ramalinga Adigal	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q67	Matching item	Kudi Arasu and a reform timeline.	Official source	
+	Ramalinga Adigal	Religious and social reform	TNPSC Group IV GS	2025	2025-07-12	Q165	Correct match	Match authors and reformers to their works	Official source	Open source
+	Ramalinga Adigal	Tamil Nadu social reform	TNPSC Group IV GS	2025	2025-07-12	Q167	Direct	Teachings on inner devotion and compassion	Official source	Open source
+	Ramalinga Adigal	Tamil Nadu reform	TNPSC Group I Prelims	2022	2022-11-19	Q41	Direct	Ramalinga Adigal and his reform work.	Official source	
+	Ramalinga Adigal	Religious and social reform	TNPSC Group IV GS	2016	2016-11-06	Q131	Correct match	Societies and religious teachings	Official source	Open source
+	Ramalinga Adigal	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q69	Distractor	Identify the author of the cited Tamil verse	Official source	Open source
+	Ramanuja	Medieval India	UPSC CSE Prelims GS I	2022		Q95	Direct	Ramanuja's teachings	Official source	Open source
+	Rani Durgavati	Medieval India	TNPSC Group IV GS	2011	2011-07-30	Q5	Distractor	Guardian of Akbar	Official source	Open source
+	Rani Lakshmibai	Revolt of 1857	TNPSC Group I Prelims	2024	2024-07-13	Q198	Answer	Hugh Rose’s remark about Rani Lakshmibai.	Official source	
+	Rani Lakshmibai	Indian resistance	TNPSC Group IV GS	2019	2019-09-01	Q113	Correct match	Match leaders of the Revolt of 1857 to regions	Official source	Open source
+	Rash Behari Bose	Modern India	UPSC CSE Prelims GS I	2022		Q53	Direct	Freedom fighters and Ghadar Party membership	Official source	Open source
+	Rettaimalai Srinivasan	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q124	Answer	Recipient of Rao Sahib, Rao Bahadur and Diwan Bahadur honors	Official source	Open source
+	Rettaimalai Srinivasan	Tamil Nadu labour movement	TNPSC Group IV GS	2024	2024-06-09	Q175	Distractor	Publisher of the Tamil paper Thozhilalan	Official source	Open source
+	Rettaimalai Srinivasan	Tamil Nadu social reform	TNPSC Group IV GS	2022	2022-07-24	Q112	Direct	Founded the Adi Dravida Mahajana Sabha named in the exam	Official source	Open source
+	Robert Bruce Foote	Ancient India / history of archaeology	UPSC CSE Prelims GS I	2026		Q11	Named in prompt	Evidence relevant to ancient river courses	Official source	Open source
+	Robert Caldwell	Tamil literature and colonial history	TNPSC Group IV GS	2012	2012-07-07	Q78	Distractor	Issued a gold coin featuring Thiruvalluvar	Official source	Open source
+	Robert Caldwell	Tamil literature	TNPSC Group IV GS	2011	2011-07-30	Q55	Distractor	Praise for Periya Puranam	Official source	Open source
+	Robert Sewell	Modern India	UPSC CSE Prelims GS I	2023		Q81	Direct	Common field of work of five researchers	Official source	Open source
+	Robert W. D. Ashe	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q137	Other option	Founders of Swaraj Party; other pairs as printed	Official source	Open source
+	Robert W. D. Ashe	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q154	False pairing	Jallianwala Bagh enquiry and other proposed links	Official source	Open source
+	Rudracharya	Ancient Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q126	Named in stem	Pallava inscription and musician/guru	Official source	Open source
+	Rukmini Lakshmipathi	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q160	Answer	Woman penalised for defying the salt laws during Civil Disobedience in Tamil Nadu.	Official source	
+	Rukmini Lakshmipathi	Tamil Nadu freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q175	Answer	Imprisonment during the Salt Satyagraha.	Official source	
+	S. Chandrasekhar	Indian science and culture	UPSC CSE Prelims GS I	2016		Q99	Option	Mathematician whose life inspired The Man Who Knew Infinity	Official source	Open source
+	S. Dharmambal	Tamil Nadu social reform	TNPSC Group IV GS	2024	2024-06-09	Q171	Distractor	Campaign against the Devadasi system	Official source	Open source
+	S. Dharmambal	Tamil Nadu social reform	TNPSC Group IV GS	2022	2022-07-24	Q111	Distractor	Tamil Nadu's first woman doctor as framed by TNPSC	Official source	Open source
+	S. Dharmambal	Tamil Nadu social reform	TNPSC Group IV GS	2012	2012-07-07	Q23	Correct match	Justice Party, Devadasi system, Vaikom and Veera Tamilannai	Official source	Open source
+	S. N. Bose	Indian science and culture	UPSC CSE Prelims GS I	2016		Q99	Option	Mathematician whose life inspired The Man Who Knew Infinity	Official source	Open source
+	S. R. Bommai	Post-independence India	TNPSC Group IV GS	2022	2022-07-24	Q186	Eponym	Match Centre–state bodies and a court judgment; surnames in titles	Official source	Open source
+	S. R. Rao	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q113	Correct match	Match Harappan sites with excavators	Official source	Open source
+	S. Radhakrishnan	Medieval and independent India	UPSC CSE Prelims GS I	2022		Q96	Named in prompt	Accounts and history of Somnath Temple	Official source	Open source
+	S. Ramanujan	Indian science and culture	UPSC CSE Prelims GS I	2016		Q99	Option	Mathematician whose life inspired The Man Who Knew Infinity	Official source	Open source
+	Sachchidananda Sinha	Independent India	UPSC CSE Prelims GS I	2024		Q61	Option	Provisional president of the Constituent Assembly	Official source	Open source
+	Saifuddin Kitchlew	Modern India	UPSC CSE Prelims GS I	2025		Q73	Option	Legal defence following Chauri Chaura	Official source	Open source
+	Saint John	Ancient India's religious history	TNPSC Group IV GS	2022	2022-07-24	Q189	Distractor	Apostle associated in the exam with introduction of Christianity to India	Official source	Open source
+	Saint Matthew	Ancient India's religious history	TNPSC Group IV GS	2022	2022-07-24	Q189	Distractor	Apostle associated in the exam with introduction of Christianity to India	Official source	Open source
+	Saint Peter	Ancient India's religious history	TNPSC Group IV GS	2022	2022-07-24	Q189	Distractor	Apostle associated in the exam with introduction of Christianity to India	Official source	Open source
+	Saint Thomas	Ancient India's religious history	TNPSC Group IV GS	2022	2022-07-24	Q189	Answer	Apostle associated in the exam with introduction of Christianity to India	Official source	Open source
+	Sakharam Ganesh Deuskar	Modern India	UPSC CSE Prelims GS I	2020		Q26	Direct	Desher Katha and its influence	Official source	Open source
+	Saminatha Sharma	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q114	Distractor	Thiruvalluvar portrait attribution as framed in the exam	Official source	Open source
+	Samudragupta	Ancient India	UPSC CSE Prelims GS I	2025		Q15	Option	Ruler during Fa-hien's visit to India	Official source	Open source
+	Samudragupta	Medieval India	TNPSC Group IV GS	2024	2024-06-09	Q160	Distractor	Second Alexander title on coins as framed by the exam key	Official source	Open source
+	Samudragupta	Ancient India	UPSC CSE Prelims GS I	2020		Q30	Option	Ruler whose inscription advised respect for other sects	Official source	Open source
+	Samudragupta	Ancient India	TNPSC Group IV GS	2016	2016-11-06	Q174	Direct	Allahabad Pillar inscription and Gupta conquests	Official source	Open source
+	Samudragupta	Ancient India	TNPSC Group IV GS	2016	2016-11-06	Q176	Distractor	Gupta ruler associated with foundation of Nalanda	Official source	Open source
+	Samudragupta	Ancient and medieval India	TNPSC Group IV GS	2013	2013-08-25	Q189	Correct match	Match historical rulers to inscriptions	Official source	Open source
+	Sanghabhuti	Ancient India	UPSC CSE Prelims GS I	2024		Q64	Direct	Buddhist text commented on by Sanghabhuti	Official source	Open source
+	Sardar Vallabhbhai Patel	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q120	Answer	Presiding over the 1931 Karachi session of the Congress.	Official source	
+	Sardar Vallabhbhai Patel	Independent India	TNPSC Group I Mains GS I	2022	2022-03-04	Q4	Direct	Integration of princely states.	Official source	
+	Sardar Vallabhbhai Patel	Freedom struggle	TNPSC Group I Prelims	2022	2022-11-19	Q172	Distractor	Non-Cooperation and the associated leader.	Official source	
+	Sardar Vallabhbhai Patel	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q183	Distractor	Speaker who reacted to Gandhi's death with the light-has-gone-out remark	Official source	Open source
+	Sarojini Naidu	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q120	Distractor	Presiding over the 1931 Karachi session of the Congress.	Official source	
+	Sarojini Naidu	Modern India	UPSC CSE Prelims GS I	2021		Q44	Option	Person associated with Songs from Prison	Official source	Open source
+	Sarojini Naidu	Modern India	UPSC CSE Prelims GS I	2021		Q46	Option	Secretary of the Hindu Female School	Official source	Open source
+	Sarojini Naidu	Modern India	UPSC CSE Prelims GS I	2015		Q48	Direct	Early Indian National Congress presidents	Official source	Open source
+	Sarojini Naidu	Tamil Nadu social reform	TNPSC Group IV GS	2011	2011-07-30	Q47	Distractor	Tamil Nadu's first woman doctor as framed in the paper	Official source	Open source
+	Satyajit Ray	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q107	Distractor	Identify author of Ambedkar: A Life	Official source	Open source
+	Satyendranath Tagore	Modern India	UPSC CSE Prelims GS I	2018		Q80	Option	Chronology of nineteenth-century social and literary developments	Official source	Open source
+	Savitribai Phule	Social reform	TNPSC Group IIIA GS	2023	2023-01-28	Q112	Distractor	Theosophical ideas in New India and Commonweal.	Official source	
+	Sekkizhar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q162	Distractor	Tamil poet associated with Odisha in the question.	Official source	
+	Senguttuvan	Ancient India	UPSC CSE Prelims GS I	2026		Q15	Direct	Tamilakam kings and dynasties	Official source	Open source
+	Serfoji	Medieval Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q173	Distractor	Thanjavur Nayak and Battle of Talikota as represented in the paper key	Official source	Open source
+	Sevappa Nayak	Medieval Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q173	Distractor	Thanjavur Nayak and Battle of Talikota as represented in the paper key	Official source	Open source
+	Shah Jahan	Medieval India	UPSC CSE Prelims GS I	2022		Q94	Option	Reign in which Yogavasistha was translated into Persian	Official source	Open source
+	Shah Jahan	Medieval India	TNPSC Group IV GS	2019	2019-09-01	Q124	Distractor	Silver rupiya and modern currency	Official source	Open source
+	Shah Jahan	Medieval India	UPSC CSE Prelims GS I	2019		Q17	Option	Emperor linked to albums and individual portraits	Official source	Open source
+	Shah Jahan	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q125	Distractor	Mughal emperor under whom Sikh Guru Tegh Bahadur was executed	Official source	Open source
+	Shah Jahan	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q185	Distractor	Chain of Justice	Official source	Open source
+	Shah Jahan Begum	Indian archaeology	TNPSC Group IV GS	2018	2018-02-11	Q191	Named in stem	Bhopal rulers who helped preserve Sanchi; tomb owners were distractors	Official source	Open source
+	Shah Nawaz Khan	India and World War II	UPSC CSE Prelims GS I	2021		Q47	Direct	Role of three Indian National Army officers	Official source	Open source
+	Shahu Maharaj	Social reform	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q29	Matching item	Reformers and movements matching.	Official source	
+	Shaikh Ahmad Sirhindi	Medieval India	UPSC CSE Prelims GS I	2019		Q13	Direct	Proposed relationships among Indian religious figures and rulers	Official source	Open source
+	Sharad Kumar	Post-independence India	TNPSC Group IV GS	2019	2019-09-01	Q114	Distractor	First Chief Vigilance Commissioner	Official source	Open source
+	Shashi Tharoor	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q107	Answer	Identify author of Ambedkar: A Life	Official source	Open source
+	Sher Khan Lodi	Colonial India	TNPSC Group IV GS	2018	2018-02-11	Q193	Answer	Grant of Pondicherry to the French	Official source	Open source
+	Sher Shah Suri	Medieval India	TNPSC Group IV GS	2019	2019-09-01	Q124	Answer	Silver rupiya and modern currency	Official source	Open source
+	Sher Shah Suri	Indian archaeology	TNPSC Group IV GS	2018	2018-02-11	Q191	Distractor	Bhopal rulers who helped preserve Sanchi; tomb owners were distractors	Official source	Open source
+	Sher Shah Suri	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q192	Answer	Identify the ruler whose original name was Farid	Official source	Open source
+	Sher Shah Suri	Medieval India	TNPSC Group IV GS	2011	2011-07-30	Q5	Distractor	Guardian of Akbar	Official source	Open source
+	Shivaji	Medieval India	TNPSC Group I/IA Prelims	2025	2025-06-15	Q23	Direct	Location of Shivaji’s coronation.	Official source	
+	Shivaji	Medieval India	TNPSC Group IV GS	2022	2022-07-24	Q164	Direct	Mentor, coronation and Surat statements	Official source	Open source
+	Shivaji	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q194	Direct	Location of coronation at Raigad	Official source	Open source
+	Shivaji	Modern India	UPSC CSE Prelims GS I	2018		Q11	Named in prompt	Politician identified from biographies, time in America and Assembly service	Official source	Open source
+	Shivaji	Medieval India	TNPSC Group IV GS	2014	2014-12-21	Q134	Direct	Birthplace at Shivneri	Official source	Open source
+	Shivaram Rajguru	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q172	Distractor	Author of Why I Am an Atheist	Official source	Open source
+	Shuddhananda Bharati	Tamil literature	TNPSC Group IV GS	2024	2024-06-09	Q129	Distractor	Praise for the Tirukkural	Official source	Open source
+	Shyama Prasad Mukherjee	Independent India	UPSC CSE Prelims GS I	2024		Q73	Direct	Parties paired with leaders	Official source	Open source
+	Shyamji Krishna Varma	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q52	Distractor	Mitra Mela association.	Official source	
+	Sidney Rowlatt	Modern India	UPSC CSE Prelims GS I	2015		Q16	Named title	Rowlatt Satyagraha and Home Rule League	Official source	Open source
+	Sikandar Lodi	Medieval India	TNPSC Group IV GS	2018	2018-02-11	Q192	Distractor	Identify the ruler whose original name was Farid	Official source	Open source
+	Sikandar Lodi	Medieval India	TNPSC Group IV GS	2016	2016-11-06	Q175	Distractor	Last Delhi Sultan	Official source	Open source
+	Simhavarman	Ancient India	UPSC CSE Prelims GS I	2025		Q14	Option	Pallava ruler associated with three titles	Official source	Open source
+	Simhavishnu	Ancient India	UPSC CSE Prelims GS I	2025		Q14	Option	Pallava ruler associated with three titles	Official source	Open source
+	Simhavishnu	Medieval Tamil Nadu	TNPSC Group IV GS	2019	2019-09-01	Q179	Named in stem	Son of Simhavishnu	Official source	Open source
+	Sir Syed Ahmad Khan	Religious and social reform	TNPSC Group IV GS	2025	2025-07-12	Q165	Correct match	Match authors and reformers to their works	Official source	Open source
+	Sir Syed Ahmad Khan	Social reform	TNPSC Group IIIA GS	2023	2023-01-28	Q112	Distractor	Theosophical ideas in New India and Commonweal.	Official source	
+	Sir Syed Ahmad Khan	Indian freedom movement	TNPSC Group IV GS	2022	2022-07-24	Q142	Distractor	Identify the speaker of a quote on faiths and national outlook	Official source	Open source
+	Sir Syed Ahmad Khan	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q153	Direct	Aligarh movement and Anglo-Oriental College	Official source	Open source
+	Sir Syed Ahmad Khan	Religious and social reform	TNPSC Group IV GS	2011	2011-07-30	Q58	Distractor	Founder of Brahmo Samaj	Official source	Open source
+	Sivasubramanianar	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q163	Correct match	Connect resistance figures with forts and places	Official source	Open source
+	Skandagupta	Ancient India	UPSC CSE Prelims GS I	2025		Q15	Option	Ruler during Fa-hien's visit to India	Official source	Open source
+	Sohan Singh Bhakna	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q52	Distractor	Mitra Mela association.	Official source	
+	Sohan Singh Bhakna	Freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q133	Matching item	Party founders and associations.	Official source	
+	Somadeva Suri	Ancient and medieval India	UPSC CSE Prelims GS I	2023		Q46	Direct	Literary works matched with authors	Official source	Open source
+	Srigupta	Ancient India	TNPSC Group IV GS	2016	2016-11-06	Q176	Distractor	Gupta ruler associated with foundation of Nalanda	Official source	Open source
+	Stafford Cripps	India and World War II	UPSC CSE Prelims GS I	2022		Q54	Named title	Constitutional proposals of the Cripps Mission	Official source	Open source
+	Stafford Cripps	India and World War II	UPSC CSE Prelims GS I	2016		Q93	Direct	Cripps Plan for India's postwar status	Official source	Open source
+	Stafford Cripps	World War II and colonial India	TNPSC Group IV GS	2011	2011-07-30	Q15	Distractor	British Viceroy who declared India at war in 1939	Official source	Open source
+	Stafford Cripps (option only)	India and World War II	UPSC CSE Prelims GS I	2021		Q43	Option	Event on 8 August 1942	Official source	Open source
+	Subhas Chandra Bose	Freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q11	Direct	Bose’s approach and Gandhian nonviolence.	Official source	
+	Subhas Chandra Bose	Freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q118	Direct	Use of the title Netaji.	Official source	
+	Subhas Chandra Bose	Freedom struggle	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q80	Correct match	Authors and their books.	Official source	
+	Subhas Chandra Bose	Modern India	UPSC CSE Prelims GS I	2026		Q16	Direct	Causes of the formation of the Forward Bloc	Official source	Open source
+	Subhas Chandra Bose	India and World War II	TNPSC Group I Mains GS I	2025	2025-12-02	Q7	Direct	Contribution of Netaji’s Indian National Army to independence.	Official source	
+	Subhas Chandra Bose	Freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q30	Matching item	Commemorative days and associated leaders.	Official source	
+	Subhas Chandra Bose	Indian freedom movement and WWII era	TNPSC Group IV GS	2025	2025-07-12	Q181	Direct	Bose's birthplace and Parakram Diwas	Official source	Open source
+	Subhas Chandra Bose	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q170	Distractor	Founder of the Naujawan Bharat Sabha.	Official source	
+	Subhas Chandra Bose	Freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q133	Matching item	Party founders and associations.	Official source	
+	Subhas Chandra Bose	Freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q134	Direct	Inquiry into Bose’s disappearance.	Official source	
+	Subhas Chandra Bose	Freedom struggle	UPSC CSE Mains GS I	2016		Q5	Direct	Compare Bose’s and Gandhi’s methods in the freedom struggle.	Official source	Open source
+	Subhas Chandra Bose	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q25	Correct match	Match presidents and political bodies including Forward Bloc	Official source	Open source
+	Subramania Bharati	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q13	Matching item	Leaders and associated places.	Official source	
+	Subramania Bharati	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q84	Distractor	Quote invoking the Russo-Japanese War in an argument for Swaraj.	Official source	
+	Subramania Bharati	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q115	Matching item	Publications, leaders, and associations.	Official source	
+	Subramania Bharati	Tamil literature	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q160	Matching item	Authors and their works.	Official source	
+	Subramania Bharati	Indian press and nationalism	TNPSC Group IV GS	2025	2025-07-12	Q115	False pairing	Match newspaper names to editors or founders	Official source	Open source
+	Subramania Bharati	Tamil literature	TNPSC Group IV GS	2024	2024-06-09	Q129	Distractor	Praise for the Tirukkural	Official source	Open source
+	Subramania Bharati	Indian press and nationalism	TNPSC Group IV GS	2022	2022-07-24	Q165	Direct	Bharati's publications and the founding of The Hindu	Official source	Open source
+	Subramania Bharati	Indian freedom movement	TNPSC Group IV GS	2019	2019-09-01	Q164	Distractor	Home Rule League in Bombay	Official source	Open source
+	Subramania Bharati	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q108	False statement	Find false statements about nationalists and reformers	Official source	Open source
+	Subramania Bharati	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q76	Direct	Identify verse not written by Bharati	Official source	Open source
+	Subramania Siva	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q13	Matching item	Leaders and associated places.	Official source	
+	Subramania Siva	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q178	Matching item	Historical figures and their institutions.	Official source	
+	Subramania Siva	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q18	Direct	Tuticorin strike.	Official source	
+	Subramania Siva	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q84	Answer	Quote invoking the Russo-Japanese War in an argument for Swaraj.	Official source	
+	Sultan Jahan Begum	Indian archaeology	TNPSC Group IV GS	2018	2018-02-11	Q191	Named in stem	Bhopal rulers who helped preserve Sanchi; tomb owners were distractors	Official source	Open source
+	Suraj Bhan	Indian archaeology	TNPSC Group IV GS	2022	2022-07-24	Q113	Correct match	Match Harappan sites with excavators	Official source	Open source
+	Surendranath Banerjea	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q159	Distractor	Raksha Bandhan protest during the Bengal partition	Official source	Open source
+	Surendranath Banerjea	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q184	Distractor	Chair of first Indian National Congress session	Official source	Open source
+	Surendranath Banerjea	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q26	False pairing	Founders of Abhinav Bharat Society	Official source	Open source
+	Surendranath Banerjee	Modern India	UPSC CSE Prelims GS I	2017		Q37	Direct	Political organisations and their founders/leaders	Official source	Open source
+	Swami Dayanand	Modern India	UPSC CSE Prelims GS I	2018		Q80	Option	Chronology of nineteenth-century social and literary developments	Official source	Open source
+	Swami Sahajanand Saraswati	Modern India	UPSC CSE Prelims GS I	2019		Q6	Direct	Movements and leaders matched	Official source	Open source
+	Swami Vivekananda	Social reform	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q54	Answer	Ramakrishna Mission.	Official source	
+	Swami Vivekananda	Religious and social reform	TNPSC Group IV GS	2016	2016-11-06	Q131	Correct match	Societies and religious teachings	Official source	Open source
+	Swami Vivekananda	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q190	Correct match	Match reformers to societies	Official source	Open source
+	T. A. Ramalingam Chettiar	India and World War I	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q84	Distractor	Medical service aboard SS Madras and the Kaisar-i-Hind Medal.	Official source	
+	T. M. Nair	India and World War I	TNPSC Group II/IIA Prelims	2026	2026-11-01	Q84	Tentative answer	Medical service aboard SS Madras and the Kaisar-i-Hind Medal.	Official source	
+	T. Neelambikai Ammaiyar	Tamil Nadu reform	TNPSC Group I/IA Prelims	2025	2025-06-15	Q78	Matching item	Title of Periyar and T. Neelambikai Ammaiyar.	Official source	
+	T. Prakasam	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q111	Distractor	Hoisting the national flag at Fort St. George in 1932.	Official source	
+	T. S. Ramanujam	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	T. S. S. Rajan	Tamil Nadu reform	TNPSC Group I Prelims	2026	2026-09-27	Q177	Matching item	Harijan Sevak Sangh executive committee.	Official source	
+	T. T. Krishnamachari	Independent India	UPSC CSE Prelims GS I	2024		Q61	Option	Provisional president of the Constituent Assembly	Official source	Open source
+	Taimur (Timur)	Medieval India	UPSC CSE Prelims GS I	2021		Q38	Direct	Invasions and arrivals matched with reigns	Official source	Open source
+	Tamilannal	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q113	Distractor	Author of Valluvarum Kuralum	Official source	Open source
+	Tatya Tope	Indian resistance	TNPSC Group IV GS	2019	2019-09-01	Q113	Correct match	Match leaders of the Revolt of 1857 to regions	Official source	Open source
+	Tej Bahadur Sapru	Modern India	UPSC CSE Prelims GS I	2019		Q15	Direct	National movement figures matched with their positions	Official source	Open source
+	Thangam Thennarasu	Post-independence Tamil Nadu	TNPSC Group IV GS	2025	2025-07-12	Q109	Direct	Chronology of Tamil Nadu finance ministers	Official source	Open source
+	Thayumanavar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q69	Answer	Identify the author of the cited Tamil verse	Official source	Open source
+	Thilagavathi	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q74	Distractor	Sahitya Akademi award for a Tamil poetry work	Official source	Open source
+	Thiru. Vi. Kalyanasundaram	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q113	Distractor	Author of Valluvarum Kuralum	Official source	Open source
+	Thiru. Vi. Kalyanasundaram	Indian press and nationalism	TNPSC Group IV GS	2025	2025-07-12	Q115	Correct match	Match newspaper names to editors or founders	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group II Mains Paper II	2025	2025-02-23	Q11	Direct	Thiruvalluvar’s views on impartiality.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q111	Direct	Kingship themes in the Tirukkural	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q114	Named in stem	Thiruvalluvar portrait attribution as framed in the exam	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2024	2024-06-09	Q125	Named in stem	Tirukkural and truthfulness	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2024	2024-06-09	Q180	Named in stem	Meaning of a figure of speech in the Tirukkural	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2024	2024-06-09	Q181	Named in stem	Distinguishing trait in the Tirukkural	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q115	Direct	Tirukkural on truth and inner clarity.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q116	Direct	Tirukkural on meat eating and compassion.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q117	Text cue	Tirukkural on poverty and sleeplessness.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q118	Direct	Tirukkural on poets and companionship.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q163	Text cue	Tirukkural on the enmity of writers.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q164	Direct	A ruler’s ability to bear criticism.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q165	Text cue	The meaning of envy in a kural.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q166	Direct	The value of timely help.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q167	Text cue	Love as a support for virtue.	Official source	
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2022	2022-07-24	Q151	Named in stem	Tirukkural comparison for a wise man's wealth	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2022	2022-07-24	Q199	Named in stem	Elements of a nation in the Tirukkural	Official source	Open source
+	Thiruvalluvar	Tamil literature	TNPSC Group IV GS	2022	2022-07-24	Q200	Named in stem	Qualities considered true jewels in the Tirukkural	Official source	Open source
+	Thiruvalluvar	Tamil literature and colonial history	TNPSC Group IV GS	2012	2012-07-07	Q78	Named in stem	Issued a gold coin featuring Thiruvalluvar	Official source	Open source
+	Thomas Babington Macaulay	Colonial India	UPSC CSE Mains GS I	2026		Q2	Named policy	Macaulay’s Minute and its effects on colonial administration and education.	Official source	
+	Thomas Babington Macaulay	Colonial India	TNPSC Group I Mains GS I	2024	2024-12-11	Q2	Direct	Recommendations of Macaulay’s Minute on education.	Official source	
+	Thomas Munro	Tamil Nadu reform	TNPSC Group II/IIA Prelims	2025	2025-09-28	Q171	Matching item	Ideologies and systems matching.	Official source	
+	Thomas Munro	Modern India	UPSC CSE Prelims GS I	2017		Q13	Direct	Introduction of the Ryotwari Settlement	Official source	Open source
+	Thuraimangalam Sivaprakasar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q170	Correct match	Match classical moral works to authors	Official source	Open source
+	Thuraimangalam Sivaprakasar	Tamil literature	TNPSC Group IV GS	2013	2013-08-25	Q141	Correct match	Match works to authors	Official source	Open source
+	Timur	Medieval India	TNPSC Group IIIA GS	2023	2023-01-28	Q152	Direct	Date of Timur’s invasion of India.	Official source	
+	Tipu Sultan	Tamil Nadu resistance	TNPSC Group IV GS	2024	2024-06-09	Q174	Correct statement	Kongu resistance to East India Company	Official source	Open source
+	Tiruppur Kumaran	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q13	Matching item	Leaders and associated places.	Official source	
+	Tiruppur Kumaran	Tamil Nadu freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q111	Distractor	Hoisting the national flag at Fort St. George in 1932.	Official source	
+	Tolkappiyar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q75	Direct	Human emotions in Tolkappiyam	Official source	Open source
+	Tyagaraja	Indian art and culture	UPSC CSE Prelims GS I	2018		Q44	Direct	Carnatic composers and their works	Official source	Open source
+	U. V. Swaminatha Iyer	Tamil literature	TNPSC Group IIIA GS	2023	2023-01-28	Q113	Distractor	Author of Manonmaniam.	Official source	
+	U. V. Swaminatha Iyer	Tamil literature	TNPSC Group IV GS	2011	2011-07-30	Q55	Distractor	Praise for Periya Puranam	Official source	Open source
+	Udiyanjeral	Ancient India	UPSC CSE Prelims GS I	2026		Q15	Direct	Tamilakam kings and dynasties	Official source	Open source
+	V. D. Savarkar	Freedom struggle	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q52	Answer	Mitra Mela association.	Official source	
+	V. D. Savarkar	Freedom struggle	TNPSC Group IIIA GS	2023	2023-01-28	Q170	Distractor	Founder of the Naujawan Bharat Sabha.	Official source	
+	V. Iswaran	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q185	Correct match	Panchayati Raj committees and chairpersons	Official source	Open source
+	V. K. Rao	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q185	False pairing	Panchayati Raj committees and chairpersons	Official source	Open source
+	V. O. Chidambaram Pillai	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2026	2026-09-27	Q13	Matching item	Leaders and associated places.	Official source	
+	V. O. Chidambaram Pillai	Tamil Nadu freedom struggle	TNPSC Group I Mains GS I	2025	2025-12-02	Q2	Direct	Swadeshi venture.	Official source	
+	V. O. Chidambaram Pillai	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q84	Distractor	Quote invoking the Russo-Japanese War in an argument for Swaraj.	Official source	
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q123	Distractor	Defence lawyer in the Alipore bomb case	Official source	Open source
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2024	2024-06-09	Q178	Direct	Identify statements about the lawyer and Swadeshi leader	Official source	Open source
+	V. O. Chidambaram Pillai	Tamil Nadu freedom struggle	TNPSC Group I Mains GS I	2023	2023-08-11	Q2	Direct	Economic nationalism in Tamil Nadu.	Official source	
+	V. O. Chidambaram Pillai	Tamil Nadu freedom struggle	TNPSC Group II/IIA Prelims	2022	2022-05-21	Q182	Direct	Swadeshi Steam Navigation Company.	Official source	
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2022	2022-07-24	Q167	Named in stem	Purpose of Swadeshi Steam Navigation Company in a passage	Official source	Open source
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q182	Direct	Sentence of V.O.C. as framed by the exam	Official source	Open source
+	V. O. Chidambaram Pillai	Modern India	UPSC CSE Prelims GS I	2015		Q46	Option	Leader of the salt march on the Tanjore coast	Official source	Open source
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q137	Other option	Founders of Swaraj Party; other pairs as printed	Official source	Open source
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q107	Direct	Swadeshi Steam Navigation and Kappalottiya Tamilan title	Official source	Open source
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q108	False statement	Find false statements about nationalists and reformers	Official source	Open source
+	V. O. Chidambaram Pillai	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q154	False pairing	Jallianwala Bagh enquiry and other proposed links	Official source	Open source
+	V. P. Singh	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q127	Distractor	Prime minister during the 42nd Amendment	Official source	Open source
+	V. R. Nedunchezhiyan	Post-independence Tamil Nadu	TNPSC Group IV GS	2025	2025-07-12	Q109	Direct	Chronology of Tamil Nadu finance ministers	Official source	Open source
+	V. T. Krishnamachari	Post-independence India	TNPSC Group IV GS	2024	2024-06-09	Q166	Distractor	Architect of India's Constitution	Official source	Open source
+	V. V. S. Aiyar	Indian press and nationalism	TNPSC Group IV GS	2025	2025-07-12	Q115	False pairing	Match newspaper names to editors or founders	Official source	Open source
+	Vagbhata	Ancient India	TNPSC Group IV GS	2018	2018-02-11	Q135	Direct	Author associated with Ashtanga Samgraha	Official source	Open source
+	Vairamuthu	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q74	Distractor	Sahitya Akademi award for a Tamil poetry work	Official source	Open source
+	Vajranandi	Ancient Tamil Nadu	TNPSC Group IV GS	2016	2016-11-06	Q127	Answer	Jain monk and Dravida Sangha in Madurai	Official source	Open source
+	Vanchinathan	Tamil Nadu freedom struggle	TNPSC Group I/IA Prelims	2025	2025-06-15	Q84	Distractor	Quote invoking the Russo-Japanese War in an argument for Swaraj.	Official source	
+	Vanchinathan	Tamil Nadu freedom struggle	TNPSC Group I Prelims	2024	2024-07-13	Q17	Distractor	First accused in the Ashe case.	Official source	
+	Vannacharabam Dandapani Swamigal	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q114	Distractor	Thiruvalluvar portrait attribution as framed in the exam	Official source	Open source
+	Varahamihira	Ancient India	TNPSC Group IV GS	2022	2022-07-24	Q188	Correct match	Match astronomer, poet, lexicographer and physician	Official source	Open source
+	Vasco da Gama	Medieval India	UPSC CSE Prelims GS I	2021		Q38	Direct	Invasions and arrivals matched with reigns	Official source	Open source
+	Veeramamunivar	Tamil literature	TNPSC Group IV GS	2011	2011-07-30	Q55	Distractor	Praise for Periya Puranam	Official source	Open source
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group I/IA Prelims	2025	2025-06-15	Q82	Direct	Kattabomman and the Ramnad collector.	Official source	
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group IA Mains GS I	2025	2025-12-08	Q6	Direct	Struggle against British rule.	Official source	
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group IV GS	2025	2025-07-12	Q118	Direct	Statements about Kattabomman's conflict with the British	Official source	Open source
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group II/IIA Prelims	2024	2024-09-14	Q84	Distractor	Original name of Oomaithurai.	Official source	
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group IIIA GS	2023	2023-01-28	Q121	Named in prompt	The British officer who executed Kattabomman.	Official source	
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q110	Direct	Chronology of deaths of resistance figures	Official source	Open source
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q163	Correct match	Connect resistance figures with forts and places	Official source	Open source
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q166	False statement	Palayakkarar system and resistance statements	Official source	Open source
+	Veerapandiya Kattabomman	Tamil Nadu resistance	TNPSC Group IV GS	2011	2011-07-30	Q32	Distractor	Early Tamil resistance to East India Company rule	Official source	Open source
+	Veeresalingam Pantulu	Independent India	UPSC CSE Prelims GS I	2018		Q70	Option	Founders of Hind Mazdoor Sabha	Official source	Open source
+	Vel Pari	Ancient Tamil Nadu	TNPSC Group IV GS	2024	2024-06-09	Q179	Distractor	Satyaputra in Ashoka's inscriptions	Official source	Open source
+	Velu Nachiyar	Tamil Nadu resistance	TNPSC Group IV GS	2025	2025-07-12	Q178	Direct	Sivagangai queen's campaign and allies	Official source	Open source
+	Velu Nachiyar	Tamil Nadu resistance	TNPSC Group IV GS	2011	2011-07-30	Q32	Distractor	Early Tamil resistance to East India Company rule	Official source	Open source
+	Venkata Krishna Pandithar	Tamil literature	TNPSC Group IV GS	2025	2025-07-12	Q114	Distractor	Thiruvalluvar portrait attribution as framed in the exam	Official source	Open source
+	Vijaya Lakshmi Pandit	Post-independence India	TNPSC Group IV GS	2013	2013-08-25	Q121	Distractor	First woman Supreme Court judge	Official source	Open source
+	Vilambi Naganar	Tamil literature	TNPSC Group IV GS	2012	2012-07-07	Q73	Distractor	Author of Iniyavai Narpathu	Official source	Open source
+	Vinayak Damodar Savarkar	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q26	Correct match	Founders of Abhinav Bharat Society	Official source	Open source
+	Vinoba Bhave	Independent India	UPSC CSE Mains GS I	2013		Q6	Direct	Objectives and results of Bhoodan and Gramdan.	Official source	Open source
+	Vira Vijaya	Medieval India	UPSC CSE Prelims GS I	2023		Q48	Option	Vijayanagara ruler associated with a Tungabhadra dam and canal	Official source	Open source
+	Virupaksha	Medieval India	UPSC CSE Prelims GS I	2023		Q48	Option	Vijayanagara ruler associated with a Tungabhadra dam and canal	Official source	Open source
+	Vishnu Digambar Paluskar	Indian art and culture	UPSC CSE Prelims GS I	2025		Q18	Direct	City of first Gandharva Mahavidyalaya	Official source	Open source
+	Vishnu Shastri Pandit	Religious and social reform	TNPSC Group IV GS	2013	2013-08-25	Q155	Correct match	Match societies and reform movements with figures	Official source	Open source
+	Vishnuvardhana	Medieval India	UPSC CSE Prelims GS I	2025		Q16	Option	Indian ruler who campaigned against Srivijaya	Official source	Open source
+	Vladimir Lenin	World War I era and aftermath	UPSC CSE Mains GS I	2014		Q10	Direct	Lenin’s 1921 New Economic Policy and its possible influence on independent India.	Official source	Open source
+	Vladimir Putin	Post-independence India	TNPSC Group IV GS	2025	2025-07-12	Q182	Correct match	Match presidents to their Republic Day guests	Official source	Open source
+	W. C. Bonnerjee	Indian freedom movement	TNPSC Group IV GS	2016	2016-11-06	Q184	Answer	Chair of first Indian National Congress session	Official source	Open source
+	W. C. Bonnerjee	Indian freedom movement	TNPSC Group IV GS	2012	2012-07-07	Q26	False pairing	Founders of Abhinav Bharat Society	Official source	Open source
+	Walter Elliot	Modern India	UPSC CSE Prelims GS I	2023		Q81	Direct	Common field of work of five researchers	Official source	Open source
+	Warren Hastings	Modern India	UPSC CSE Prelims GS I	2018		Q89	Direct	Colonial education institutions and proposed founders	Official source	Open source
+	William Bentinck	Tamil Nadu resistance	TNPSC Group IV GS	2012	2012-07-07	Q27	Correct match	Vellore uprising and officials	Official source	Open source
+	William Carey	Modern India	UPSC CSE Prelims GS I	2020		Q34	Option	Reason for founding Fort William College	Official source	Open source
+	William Hunter	Indian freedom movement	TNPSC Group IV GS	2014	2014-12-21	Q137	Other option	Founders of Swaraj Party; other pairs as printed	Official source	Open source
+	William Hunter	Indian freedom movement	TNPSC Group IV GS	2013	2013-08-25	Q154	Correct match	Jallianwala Bagh enquiry and other proposed links	Official source	Open source
+	William Jones	Modern India	UPSC CSE Prelims GS I	2018		Q89	Direct	Colonial education institutions and proposed founders	Official source	Open source
+	William Jones	Ancient India	UPSC CSE Prelims GS I	2016		Q39	Option	First decipherment of the Ashokan edicts	Official source	Open source
+	William Pitt the Younger	Modern India	UPSC CSE Prelims GS I	2023		Q50	Option title	Act making the Governor General of Bengal the Governor General of India	Official source	Open source
+	Winston Churchill	World history and WWII-era figure	TNPSC Group IV GS	2024	2024-06-09	Q105	Distractor	I Have a Dream speech, not a WWII topic	Official source	Open source
+	Yusuf Adil Shah	Medieval India	UPSC CSE Prelims GS I	2024		Q56	Option	Ruler who let the Portuguese fortify Bhatkal	Official source	Open source
+	Yusuf Khan (Khan Sahib)	Tamil Nadu resistance	TNPSC Group IV GS	2022	2022-07-24	Q166	Correct statement	Palayakkarar system and resistance statements	Official source	Open source

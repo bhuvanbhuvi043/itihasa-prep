@@ -1,0 +1,6 @@
+{
+  "name": "Itihasa Prep — TNPSC & UPSC History Study Studio",
+  "description": "End-to-end TNPSC Group I–IV and UPSC CSE History study studio with swipe-to-learn flashcards, complete syllabus chapters, past-paper practice quizzes, and a 500+ historical figures archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
